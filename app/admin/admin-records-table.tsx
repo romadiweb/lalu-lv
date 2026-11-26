@@ -113,9 +113,9 @@ export function AdminRecordsTable({
         <table className="admin-table">
           <thead>
             <tr>
-              <th className={isProducts ? "admin-thumbnail-cell" : undefined}>{isProducts ? "Attēls" : "ID"}</th>
+              {section !== "pazinojumi" && <th className={isProducts ? "admin-thumbnail-cell" : undefined}>{isProducts ? "Attēls" : "ID"}</th>}
               {columns.map((column) => (
-                <th key={column}>{column}</th>
+                <th key={column}>{column === "is_active" ? "Aktīvs" : section === "pazinojumi" && column === "title" ? "Paziņojuma teksts" : column}</th>
               ))}
               <th>Darbība</th>
             </tr>
@@ -124,13 +124,13 @@ export function AdminRecordsTable({
             {visibleRecords.length ? (
               visibleRecords.map((record) => (
                 <tr key={record.id}>
-                  <td className={isProducts ? "admin-thumbnail-cell" : undefined}>
+                  {section !== "pazinojumi" && <td className={isProducts ? "admin-thumbnail-cell" : undefined}>
                     {isProducts ? (
                       <Link className="admin-product-thumbnail" href={`/admin/${section}/${record.id}/`} aria-label={`Labot produktu: ${record.name}`}>
                         {record.imageUrl ? <Image src={record.imageUrl} alt="" width={56} height={56} sizes="56px" /> : <span className="admin-thumbnail-fallback">Nav attēla</span>}
                       </Link>
                     ) : record.id}
-                  </td>
+                  </td>}
                   {columns.map((column) => (
                     <td key={column}>{record[column]}</td>
                   ))}
@@ -151,18 +151,18 @@ export function AdminRecordsTable({
                     >
                       Labot
                     </Link>
-                    <DeleteRecordForm
+                    {section !== "piegades-cenas" && <DeleteRecordForm
                       section={section}
                       id={record.id}
                       compact
-                    />
+                    />}
                     </div>
                   </td>
                 </tr>
               ))
             ) : (
               <tr>
-                <td className="admin-empty-row" colSpan={columns.length + 2}>
+                <td className="admin-empty-row" colSpan={columns.length + (section === "pazinojumi" ? 1 : 2)}>
                   Nekas neatbilst izvēlētajiem filtriem.
                 </td>
               </tr>

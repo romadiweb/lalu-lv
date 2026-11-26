@@ -5,9 +5,10 @@ import styles from "./faq-section.module.css";
 
 const faqItems = [
   {
-    question: "Vai visi LaLu darbi ir darināti ar rokām?",
+    question: "Vai ir pieejamas dāvanu kartes?",
     answer:
-      "Jā, LaLu izstrādājumi top radošajā darbnīcā, katram piešķirot savu raksturu. Nelielas atšķirības ir dabiska roku darba daļa un padara katru darinājumu īpašu.",
+      "Jā, LaLu dāvanu kartes vari iegādāties interneta veikalā.",
+    href: "/veikals/category/davanu-kartes/",
   },
   {
     question: "Kā varu iegādāties LaLu darinājumus?",
@@ -86,7 +87,7 @@ export function FaqSection() {
                 role="region"
               >
                 <div className={styles.answerInner}>
-                  <p>{item.answer}</p>
+                  <p>{item.answer} {item.href ? <a className="underline" href={item.href}>Apskatīt dāvanu kartes</a> : null}</p>
                 </div>
               </div>
             </div>

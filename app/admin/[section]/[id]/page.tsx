@@ -13,6 +13,10 @@ import { getAdminResource, type AdminField } from "@/lib/admin/resources";
 function FieldInput({ field, value }: { field: AdminField; value: unknown }) {
   const serializedValue = serializeFieldInputValue(field.type, value);
 
+  if (field.type === "checkbox") {
+    return <input id={field.name} name={field.name} type="checkbox" value="true" defaultChecked={serializedValue === "true"} />;
+  }
+
   if (field.type === "multiselect") {
     const selected = new Set(Array.isArray(value) ? value.map(String) : []);
     return (
@@ -119,6 +123,8 @@ export default async function AdminRecordPage({ params }: PageProps<"/admin/[sec
   }
 
   const isNew = id === "new";
+  const isDeliveryRate = section === "piegades-cenas";
+  if (isNew && isDeliveryRate) notFound();
   const [record, fields] = await Promise.all([
     isNew ? emptyRecord(resource) : getRecord(resource, id),
     resolveResourceFields(resource),
@@ -135,7 +141,7 @@ export default async function AdminRecordPage({ params }: PageProps<"/admin/[sec
     <main>
       <header className="admin-header">
         <div>
-          <h1>{isNew ? "Jauns ieraksts" : "Labot ierakstu"}</h1>
+          <h1>{isDeliveryRate ? String(record.title) : isNew ? "Jauns ieraksts" : "Labot ierakstu"}</h1>
           <p>{resource.label}: {resource.description}</p>
         </div>
         <Link className="admin-button" href={`/admin/${resource.section}/`}>
@@ -161,7 +167,7 @@ export default async function AdminRecordPage({ params }: PageProps<"/admin/[sec
         {resource.section === "veikala-produkti" ? (
           <ProductImagesInput value={record.product_images} />
         ) : null}
-        <RecordFormActions canDelete={!isNew} />
+        <RecordFormActions canDelete={!isNew && !isDeliveryRate} />
       </form>
     </main>
   );

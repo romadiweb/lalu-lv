@@ -29,11 +29,12 @@ export default async function MeistarklasesPage() {
 
         <div className={styles.visitBand}>
           <div className={styles.visitCopy}>
-            <h2>Meistarklase var atbraukt arī pie jums</h2>
+            <h2>Izbraukuma meistarklases jūsu izvēlētajā vietā</h2>
             <p>
-              Ja grupa jau ir kopā skolā, uzņēmumā vai svētku vietā, radošo
-              nodarbību var sarunāt ārpus darbnīcas ar sagatavotu materiālu
-              komplektu.
+              Piedāvāju radošās meistarklases klātienē — skolās, kolektīvos,
+              uzņēmumu pasākumos un citās privātās svinībās. Ierodos jūsu
+              norādītajā vietā ar iepriekš sagatavotiem materiāliem katram
+              dalībniekam un vadu nodarbību no sākuma līdz beigām.
             </p>
             <a href="/pieteikties/">Pieteikties meistarklasei</a>
           </div>
@@ -50,10 +51,10 @@ export default async function MeistarklasesPage() {
         </div>
 
         <div className={styles.copy}>
-          <h2>Viss nepieciešamais jau būs sagatavots.</h2>
+          <h2>Viss nepieciešamais jau būs sagatavots</h2>
           <p>
-            Meistarklases top siltā darbnīcas ritmā: ar materiāliem uz galda,
-            skaidru vadību un vietu katram dalībniekam darboties savā tempā.
+            Meistarklasēs tevi sagaida iepriekš sagatavoti materiāli, skaidra
+            vadība, individuāla pieeja un vieta, kur katram darboties savā ritmā.
           </p>
         </div>
 

@@ -42,9 +42,9 @@ export default async function AdminSectionPage({ params, searchParams }: PagePro
           <h1>{resource.label}</h1>
           <p>{resource.description}</p>
         </div>
-        <Link className="admin-button" href={`/admin/${resource.section}/new/`}>
+        {section !== "piegades-cenas" && <Link className="admin-button" href={`/admin/${resource.section}/new/`}>
           Pievienot
-        </Link>
+        </Link>}
       </header>
 
       <AdminRecordsTable

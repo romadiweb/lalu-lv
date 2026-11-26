@@ -170,6 +170,38 @@
   align-items: start;
 }
 
+.sectionIntro.excursionPrices {
+  grid-template-columns: minmax(0, 1fr);
+  gap: 24px;
+  margin-bottom: 0;
+}
+
+.excursionPriceTable {
+  width: 100%;
+  border-collapse: collapse;
+  color: var(--ink);
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.excursionPriceTable th,
+.excursionPriceTable td {
+  border: 1px solid var(--hairline);
+  padding: 14px clamp(12px, 4vw, 48px);
+  vertical-align: middle;
+}
+
+.excursionPriceTable th {
+  font-weight: 500;
+  text-align: left;
+}
+
+.excursionPriceTable td {
+  width: 40%;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+
 .offerCard {
   position: relative;
   display: grid;

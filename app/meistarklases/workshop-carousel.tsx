@@ -88,7 +88,7 @@ export function WorkshopCarousel({ workshops, offers }: { workshops: Workshop[];
       ) : null}
 
       <div className={styles.masterclassGrid} ref={trackRef}>
-        {workshops.map((item) => (
+        {workshops.map((item, index) => (
           <article className={styles.masterclassCard} data-workshop-card key={item.id}>
             <div className={styles.masterclassImageWrap}>
               <Image
@@ -100,7 +100,7 @@ export function WorkshopCarousel({ workshops, offers }: { workshops: Workshop[];
               />
             </div>
             <div className={styles.masterclassCopy}>
-              <h2><button type="button" className={styles.cardTrigger} aria-haspopup="dialog" onClick={() => setSelectedWorkshop(item)}>{item.title}</button></h2>
+              <h2><button type="button" className={styles.cardTrigger} aria-haspopup="dialog" onClick={() => setSelectedWorkshop(item)}>{index + 1}. {item.title}</button></h2>
               <p>{item.intro}</p>
               <dl>
                 <div>
