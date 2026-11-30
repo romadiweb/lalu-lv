@@ -1,0 +1,1764 @@
+{
+  "products": [
+    {
+      "category": "zaki",
+      "external_id": "2934318",
+      "old_url": "https://www.lalu.lv/veikals/item/rotallietas/zaki/rotallieta---roza-pavasaris/",
+      "api": {
+        "id": "2934318",
+        "name": "Rotaļlieta LaLu zaķis ar apkaklīti - \"Rozā pavasaris\".",
+        "sku": "ZAĶ 1",
+        "brand": "LaLu",
+        "category": "Rotaļlietas  /Zaķi",
+        "price": 10,
+        "price_undiscounted": 10,
+        "currency": "EUR",
+        "weight": 0,
+        "stock": 1,
+        "variants": [
+          {
+            "id": "4926002",
+            "options": [
+              {
+                "title": "Rozā"
+              }
+            ],
+            "price": 10,
+            "price_undiscounted": 10,
+            "sku": "",
+            "stock": null,
+            "weight": null
+          },
+          {
+            "id": "4926003",
+            "options": [
+              {
+                "title": "Zils"
+              }
+            ],
+            "price": 10,
+            "price_undiscounted": 10,
+            "sku": "",
+            "stock": null,
+            "weight": null
+          },
+          {
+            "id": "4926004",
+            "options": [
+              {
+                "title": "Pelēks"
+              }
+            ],
+            "price": 10,
+            "price_undiscounted": 10,
+            "sku": "",
+            "stock": null,
+            "weight": null
+          },
+          {
+            "id": "4926005",
+            "options": [
+              {
+                "title": "Dzeltens"
+              }
+            ],
+            "price": 10,
+            "price_undiscounted": 10,
+            "sku": "",
+            "stock": null,
+            "weight": null
+          }
+        ]
+      },
+      "pictures": {
+        "cdn": "https://site-1900478.mozfiles.com/",
+        "item": [
+          {
+            "id": "4125044",
+            "url": "https://site-1900478.mozfiles.com/files/1900478/catitems/DSC_0170-1a8ba9578131b1e38060ae4838e5c5a0.JPG?4125044",
+            "thumb": "https://site-1900478.mozfiles.com/files/1900478/catitems/thumb/DSC_0170-1a8ba9578131b1e38060ae4838e5c5a0.JPG?4125044",
+            "size_set": {
+              "st": "files/1900478/catitems/thumb/DSC_0170-1a8ba9578131b1e38060ae4838e5c5a0.JPG?4125044",
+              "m": "files/1900478/catitems/DSC_0170-1a8ba9578131b1e38060ae4838e5c5a0.JPG?4125044"
+            }
+          },
+          {
+            "id": "4125045",
+            "url": "https://site-1900478.mozfiles.com/files/1900478/catitems/DSC_0172-5cb2b9d9502ffcb2ef7b869a6dc9dade.JPG?4125045",
+            "thumb": "https://site-1900478.mozfiles.com/files/1900478/catitems/thumb/DSC_0172-5cb2b9d9502ffcb2ef7b869a6dc9dade.JPG?4125045",
+            "size_set": {
+              "st": "files/1900478/catitems/thumb/DSC_0172-5cb2b9d9502ffcb2ef7b869a6dc9dade.JPG?4125045",
+              "m": "files/1900478/catitems/DSC_0172-5cb2b9d9502ffcb2ef7b869a6dc9dade.JPG?4125045"
+            }
+          },
+          {
+            "id": "4125046",
+            "url": "https://site-1900478.mozfiles.com/files/1900478/catitems/DSC_0171-c9516cb2c22194ab1f2afcc8f5d022dd.JPG?4125046",
+            "thumb": "https://site-1900478.mozfiles.com/files/1900478/catitems/thumb/DSC_0171-c9516cb2c22194ab1f2afcc8f5d022dd.JPG?4125046",
+            "size_set": {
+              "st": "files/1900478/catitems/thumb/DSC_0171-c9516cb2c22194ab1f2afcc8f5d022dd.JPG?4125046",
+              "m": "files/1900478/catitems/DSC_0171-c9516cb2c22194ab1f2afcc8f5d022dd.JPG?4125046"
+            }
+          },
+          {
+            "id": "4125047",
+            "url": "https://site-1900478.mozfiles.com/files/1900478/catitems/DSC_0173-be73fcc167f72368b02569594cd5ed15.JPG?4125047",
+            "thumb": "https://site-1900478.mozfiles.com/files/1900478/catitems/thumb/DSC_0173-be73fcc167f72368b02569594cd5ed15.JPG?4125047",
+            "size_set": {
+              "st": "files/1900478/catitems/thumb/DSC_0173-be73fcc167f72368b02569594cd5ed15.JPG?4125047",
+              "m": "files/1900478/catitems/DSC_0173-be73fcc167f72368b02569594cd5ed15.JPG?4125047"
+            }
+          },
+          {
+            "id": "4146618",
+            "url": "https://site-1900478.mozfiles.com/files/1900478/catitems/DSC_0092-1499df11616760411ef8bbf17a94ae03.JPG?4146618",
+            "thumb": "https://site-1900478.mozfiles.com/files/1900478/catitems/thumb/DSC_0092-1499df11616760411ef8bbf17a94ae03.JPG?4146618",
+            "size_set": {
+              "st": "files/1900478/catitems/thumb/DSC_0092-1499df11616760411ef8bbf17a94ae03.JPG?4146618",
+              "m": "files/1900478/catitems/DSC_0092-1499df11616760411ef8bbf17a94ae03.JPG?4146618"
+            }
+          },
+          {
+            "id": "4146619",
+            "url": "https://site-1900478.mozfiles.com/files/1900478/catitems/DSC_0093-edd4c046c47cb126b453f31ba20fff20.JPG?4146619",
+            "thumb": "https://site-1900478.mozfiles.com/files/1900478/catitems/thumb/DSC_0093-edd4c046c47cb126b453f31ba20fff20.JPG?4146619",
+            "size_set": {
+              "st": "files/1900478/catitems/thumb/DSC_0093-edd4c046c47cb126b453f31ba20fff20.JPG?4146619",
+              "m": "files/1900478/catitems/DSC_0093-edd4c046c47cb126b453f31ba20fff20.JPG?4146619"
+            }
+          },
+          {
+            "id": "4146620",
+            "url": "https://site-1900478.mozfiles.com/files/1900478/catitems/DSC_0094-a75f359ab2874adc4dca32935850c5b2.JPG?4146620",
+            "thumb": "https://site-1900478.mozfiles.com/files/1900478/catitems/thumb/DSC_0094-a75f359ab2874adc4dca32935850c5b2.JPG?4146620",
+            "size_set": {
+              "st": "files/1900478/catitems/thumb/DSC_0094-a75f359ab2874adc4dca32935850c5b2.JPG?4146620",
+              "m": "files/1900478/catitems/DSC_0094-a75f359ab2874adc4dca32935850c5b2.JPG?4146620"
+            }
+          },
+          {
+            "id": "5055741",
+            "url": "https://site-1900478.mozfiles.com/files/1900478/catitems/20230127_105101-b4ac1fcc317fcada40a980bd87079893.jpeg?5055741",
+            "thumb": "https://site-1900478.mozfiles.com/files/1900478/catitems/thumb/20230127_105101-b4ac1fcc317fcada40a980bd87079893.jpeg?5055741",
+            "size_set": {
+              "st": "files/1900478/catitems/thumb/20230127_105101-b4ac1fcc317fcada40a980bd87079893.jpeg?5055741",
+              "m": "files/1900478/catitems/20230127_105101-b4ac1fcc317fcada40a980bd87079893.jpeg?5055741"
+            }
+          }
+        ],
+        "variants": []
+      },
+      "description": "Skaisti rozā zaķēns.. Rūpīgs un kvalitatīvs roku darbs. Zaķītis gatavota no materiāla, kas paredzēts un drošs arī pavisam maziem bērniņiem, laikā, kad visu vēl gribas bāzt mutītē.\n\nRotaļlieta, suvenīrs. Garums aptuveni 13 cm.\n\nJa izvēlaties pasūtījumu saņemt dāvanu kārbiņā, tad to jūs saņemsiet jau iesaiņotu kā gatavu dāvanu, kastītē ar lodziņu. Jāpasūta atsevišķi.\n\nAtceries. Katrs no darbiem tiek darināts rokām, tādēļ var nedaudz atšķirties no redzamā, gadījumā, ja tas tiek gatavots tieši jums.\n\nDrošība un augsta kvalitāte ir LaLu radīto produktu prioritāte.\n\nKopšana: Liekam veļas maisiņā. Mazgā 30 grādos rokas /vilnas režīmā vai rokām. Pievieno dabīgam materiālam paredzētos veļas mazgāšanas līdzekļus.\n\nJa tevi interesē citas krāsas un to salikumi, droši dod ziņu. Pagatavošu tieši jums vēlamajās krāsās.\n\nEkrānā redzamais krāsu tonis dažreiz, mazliet var atšķirties no reālā izstrādājuma krāsu toņa, pircēja izmantojamo elektronisko ierīču īpatnību dēļ. www.lalu.lv",
+      "images": [
+        {
+          "source_url": "https://site-1900478.mozfiles.com/files/1900478/catitems/DSC_0170-1a8ba9578131b1e38060ae4838e5c5a0.JPG?4125044",
+          "url": "/images/toy-products/ce2c27c4db9c14b4b65e.jpg",
+          "sha256": "ce2c27c4db9c14b4b65e6810614251f57f70b7de0a6e9af0e2c487ef5995f4ce"
+        },
+        {
+          "source_url": "https://site-1900478.mozfiles.com/files/1900478/catitems/DSC_0172-5cb2b9d9502ffcb2ef7b869a6dc9dade.JPG?4125045",
+          "url": "/images/toy-products/52f025e1f0ba898e0ce8.jpg",
+          "sha256": "52f025e1f0ba898e0ce8d3a40eeec879b00442341733b0b585e6e5827c8fb8bf"
+        },
+        {
+          "source_url": "https://site-1900478.mozfiles.com/files/1900478/catitems/DSC_0171-c9516cb2c22194ab1f2afcc8f5d022dd.JPG?4125046",
+          "url": "/images/toy-products/895cf9fb811dc375125a.jpg",
+          "sha256": "895cf9fb811dc375125a033e3ef02cf18daaef3dc2afda5eb097c8ea21402589"
+        },
+        {
+          "source_url": "https://site-1900478.mozfiles.com/files/1900478/catitems/DSC_0173-be73fcc167f72368b02569594cd5ed15.JPG?4125047",
+          "url": "/images/toy-products/14aabab27774c909089b.jpg",
+          "sha256": "14aabab27774c909089b1b7160f25975e47131ddbf249bd010b7dfff42389ad2"
+        },
+        {
+          "source_url": "https://site-1900478.mozfiles.com/files/1900478/catitems/DSC_0092-1499df11616760411ef8bbf17a94ae03.JPG?4146618",
+          "url": "/images/toy-products/7aa085cb9f4bc02c130c.jpg",
+          "sha256": "7aa085cb9f4bc02c130c49dc7d9e01672c4bed0c4495fb5f0748ad39556482f5"
+        },
+        {
+          "source_url": "https://site-1900478.mozfiles.com/files/1900478/catitems/DSC_0093-edd4c046c47cb126b453f31ba20fff20.JPG?4146619",
+          "url": "/images/toy-products/e4bd0e4a6dca536dd6c2.jpg",
+          "sha256": "e4bd0e4a6dca536dd6c2429a51803f03ded548af8c535ab1ed3632f740995276"
+        },
+        {
+          "source_url": "https://site-1900478.mozfiles.com/files/1900478/catitems/DSC_0094-a75f359ab2874adc4dca32935850c5b2.JPG?4146620",
+          "url": "/images/toy-products/01044bbedabce16e02fe.jpg",
+          "sha256": "01044bbedabce16e02fef4153499b9bc2277b62b1287cccf9c3991fe3374dea6"
+        },
+        {
+          "source_url": "https://site-1900478.mozfiles.com/files/1900478/catitems/20230127_105101-b4ac1fcc317fcada40a980bd87079893.jpeg?5055741",
+          "url": "/images/toy-products/4c25773225c518e697ef.jpeg",
+          "sha256": "4c25773225c518e697ef05da3ad39027b3ddfcf11761c1cbd0f50140cefc864d"
+        }
+      ]
+    },
+    {
+      "category": "zaki",
+      "external_id": "3381337",
+      "old_url": "https://www.lalu.lv/veikals/item/rotallietas/zaki/mazs-mils-lalu-rotalu-zakens/",
+      "api": {
+        "id": "3381337",
+        "name": "Mazs mīļš LaLu pelēkas krāsas rotaļu zaķēns! ",
+        "sku": "ZAĶ 2",
+        "brand": "LaLu",
+        "category": "Rotaļlietas  /Zaķi",
+        "price": 10,
+        "price_undiscounted": 10,
+        "currency": "EUR",
+        "weight": 0,
+        "stock": 1,
+        "variants": [
+          {
+            "id": "5879307",
+            "options": [
+              {
+                "title": "Rozā"
+              }
+            ],
+            "price": 10,
+            "price_undiscounted": 10,
+            "sku": "",
+            "stock": null,
+            "weight": null
+          },
+          {
+            "id": "5879308",
+            "options": [
+              {
+                "title": "Zils"
+              }
+            ],
+            "price": 10,
+            "price_undiscounted": 10,
+            "sku": "",
+            "stock": null,
+            "weight": null
+          },
+          {
+            "id": "5879309",
+            "options": [
+              {
+                "title": "Pelēks"
+              }
+            ],
+            "price": 10,
+            "price_undiscounted": 10,
+            "sku": "",
+            "stock": null,
+            "weight": null
+          },
+          {
+            "id": "5879310",
+            "options": [
+              {
+                "title": "Dzeltens"
+              }
+            ],
+            "price": 10,
+            "price_undiscounted": 10,
+            "sku": "",
+            "stock": null,
+            "weight": null
+          }
+        ]
+      },
+      "pictures": {
+        "cdn": "https://site-1900478.mozfiles.com/",
+        "item": [
+          {
+            "id": "5055641",
+            "url": "https://site-1900478.mozfiles.com/files/1900478/catitems/20230127_105635-4f66318a4ff7c6c39c5a893095bbc3f5.jpeg?5055641",
+            "thumb": "https://site-1900478.mozfiles.com/files/1900478/catitems/thumb/20230127_105635-4f66318a4ff7c6c39c5a893095bbc3f5.jpeg?5055641",
+            "size_set": {
+              "st": "files/1900478/catitems/thumb/20230127_105635-4f66318a4ff7c6c39c5a893095bbc3f5.jpeg?5055641",
+              "m": "files/1900478/catitems/20230127_105635-4f66318a4ff7c6c39c5a893095bbc3f5.jpeg?5055641"
+            }
+          },
+          {
+            "id": "5055642",
+            "url": "https://site-1900478.mozfiles.com/files/1900478/catitems/20230127_105605-6b2c6a09d8592ba4e9f59b641e673e13.jpeg?5055642",
+            "thumb": "https://site-1900478.mozfiles.com/files/1900478/catitems/thumb/20230127_105605-6b2c6a09d8592ba4e9f59b641e673e13.jpeg?5055642",
+            "size_set": {
+              "st": "files/1900478/catitems/thumb/20230127_105605-6b2c6a09d8592ba4e9f59b641e673e13.jpeg?5055642",
+              "m": "files/1900478/catitems/20230127_105605-6b2c6a09d8592ba4e9f59b641e673e13.jpeg?5055642"
+            }
+          },
+          {
+            "id": "5055643",
+            "url": "https://site-1900478.mozfiles.com/files/1900478/catitems/20230127_105629-12fcc512514f23c9b55760d74183a48e.jpeg?5055643",
+            "thumb": "https://site-1900478.mozfiles.com/files/1900478/catitems/thumb/20230127_105629-12fcc512514f23c9b55760d74183a48e.jpeg?5055643",
+            "size_set": {
+              "st": "files/1900478/catitems/thumb/20230127_105629-12fcc512514f23c9b55760d74183a48e.jpeg?5055643",
+              "m": "files/1900478/catitems/20230127_105629-12fcc512514f23c9b55760d74183a48e.jpeg?5055643"
+            }
+          },
+          {
+            "id": "5055644",
+            "url": "https://site-1900478.mozfiles.com/files/1900478/catitems/20230127_105631-d15ff34f286dcacaf523884e774ce87e.jpeg?5055644",
+            "thumb": "https://site-1900478.mozfiles.com/files/1900478/catitems/thumb/20230127_105631-d15ff34f286dcacaf523884e774ce87e.jpeg?5055644",
+            "size_set": {
+              "st": "files/1900478/catitems/thumb/20230127_105631-d15ff34f286dcacaf523884e774ce87e.jpeg?5055644",
+              "m": "files/1900478/catitems/20230127_105631-d15ff34f286dcacaf523884e774ce87e.jpeg?5055644"
+            }
+          },
+          {
+            "id": "5055645",
+            "url": "https://site-1900478.mozfiles.com/files/1900478/catitems/20230127_105654-d782f9dff974f18b4157cb6e693ecdd3.jpeg?5055645",
+            "thumb": "https://site-1900478.mozfiles.com/files/1900478/catitems/thumb/20230127_105654-d782f9dff974f18b4157cb6e693ecdd3.jpeg?5055645",
+            "size_set": {
+              "st": "files/1900478/catitems/thumb/20230127_105654-d782f9dff974f18b4157cb6e693ecdd3.jpeg?5055645",
+              "m": "files/1900478/catitems/20230127_105654-d782f9dff974f18b4157cb6e693ecdd3.jpeg?5055645"
+            }
+          },
+          {
+            "id": "5055646",
+            "url": "https://site-1900478.mozfiles.com/files/1900478/catitems/20230127_105657-9a8dc1fd2ef2f98b6bfe4b30aa3833be.jpeg?5055646",
+            "thumb": "https://site-1900478.mozfiles.com/files/1900478/catitems/thumb/20230127_105657-9a8dc1fd2ef2f98b6bfe4b30aa3833be.jpeg?5055646",
+            "size_set": {
+              "st": "files/1900478/catitems/thumb/20230127_105657-9a8dc1fd2ef2f98b6bfe4b30aa3833be.jpeg?5055646",
+              "m": "files/1900478/catitems/20230127_105657-9a8dc1fd2ef2f98b6bfe4b30aa3833be.jpeg?5055646"
+            }
+          },
+          {
+            "id": "5055647",
+            "url": "https://site-1900478.mozfiles.com/files/1900478/catitems/20230127_105714-8253248fe7b3c64933e9ce4f4789bec6.jpeg?5055647",
+            "thumb": "https://site-1900478.mozfiles.com/files/1900478/catitems/thumb/20230127_105714-8253248fe7b3c64933e9ce4f4789bec6.jpeg?5055647",
+            "size_set": {
+              "st": "files/1900478/catitems/thumb/20230127_105714-8253248fe7b3c64933e9ce4f4789bec6.jpeg?5055647",
+              "m": "files/1900478/catitems/20230127_105714-8253248fe7b3c64933e9ce4f4789bec6.jpeg?5055647"
+            }
+          },
+          {
+            "id": "5055745",
+            "url": "https://site-1900478.mozfiles.com/files/1900478/catitems/20230127_105101-e9f55139fd50fc711fe7628853204774.jpeg?5055745",
+            "thumb": "https://site-1900478.mozfiles.com/files/1900478/catitems/thumb/20230127_105101-e9f55139fd50fc711fe7628853204774.jpeg?5055745",
+            "size_set": {
+              "st": "files/1900478/catitems/thumb/20230127_105101-e9f55139fd50fc711fe7628853204774.jpeg?5055745",
+              "m": "files/1900478/catitems/20230127_105101-e9f55139fd50fc711fe7628853204774.jpeg?5055745"
+            }
+          }
+        ],
+        "variants": []
+      },
+      "description": "Skaisti pelēks zaķēns. Rūpīgs un kvalitatīvs roku darbs. Zaķītis gatavota no materiāla, kas paredzēts un drošs arī pavisam maziem bērniņiem, laikā, kad visu vēl gribas bāzt mutītē. Antialerģisks pildījums.\n\nRotaļlieta, suvenīrs. Garums aptuveni 13 cm.\n\nJa izvēlaties pasūtījumu saņemt dāvanu kārbiņā, tad to jūs saņemsiet jau iesaiņotu kā gatavu dāvanu, kastītē ar lodziņu. Jāpasūta atsevišķi.\n\nAtceries. Katrs no darbiem tiek darināts rokām, tādēļ var nedaudz atšķirties no redzamā, gadījumā, ja tas tiek gatavots tieši jums.\n\nDrošība un augsta kvalitāte ir LaLu radīto produktu prioritāte.\n\nKopšana: Liekam veļas maisiņā. Mazgā 30 grādos rokas /vilnas režīmā vai rokām. Pievieno dabīgam materiālam paredzētos veļas mazgāšanas līdzekļus.\n\nJa tevi interesē citas krāsas un to salikumi, droši dod ziņu. Pagatavošu tieši jums vēlamajās krāsās.\n\nEkrānā redzamais krāsu tonis dažreiz, mazliet var atšķirties no reālā izstrādājuma krāsu toņa, pircēja izmantojamo elektronisko ierīču īpatnību dēļ. www.lalu.lv",
+      "images": [
+        {
+          "source_url": "https://site-1900478.mozfiles.com/files/1900478/catitems/20230127_105635-4f66318a4ff7c6c39c5a893095bbc3f5.jpeg?5055641",
+          "url": "/images/toy-products/6c33e09ea20fed6704cc.jpeg",
+          "sha256": "6c33e09ea20fed6704ccd389e1b8237576bda39da360a9b1647a781611ab87da"
+        },
+        {
+          "source_url": "https://site-1900478.mozfiles.com/files/1900478/catitems/20230127_105605-6b2c6a09d8592ba4e9f59b641e673e13.jpeg?5055642",
+          "url": "/images/toy-products/7d9f255dc0555bfeed44.jpeg",
+          "sha256": "7d9f255dc0555bfeed44abf6d9f852c92a3482d3a6383a1b875a191ccb50816b"
+        },
+        {
+          "source_url": "https://site-1900478.mozfiles.com/files/1900478/catitems/20230127_105629-12fcc512514f23c9b55760d74183a48e.jpeg?5055643",
+          "url": "/images/toy-products/ec42b9fbaec474aa9f5b.jpeg",
+          "sha256": "ec42b9fbaec474aa9f5b64d31a134d919b8d38f9efea032533f26accf8126fe1"
+        },
+        {
+          "source_url": "https://site-1900478.mozfiles.com/files/1900478/catitems/20230127_105631-d15ff34f286dcacaf523884e774ce87e.jpeg?5055644",
+          "url": "/images/toy-products/5e5b25ba24adebb1d3d1.jpeg",
+          "sha256": "5e5b25ba24adebb1d3d1e9a4fc1b68fe69d4e7525c7d92fa1c58728c368b6676"
+        },
+        {
+          "source_url": "https://site-1900478.mozfiles.com/files/1900478/catitems/20230127_105654-d782f9dff974f18b4157cb6e693ecdd3.jpeg?5055645",
+          "url": "/images/toy-products/9a7f4f1b5b2dec7c6bd7.jpeg",
+          "sha256": "9a7f4f1b5b2dec7c6bd715a26c23a0f75f4fdd2d6da37b92507e28b531152cfb"
+        },
+        {
+          "source_url": "https://site-1900478.mozfiles.com/files/1900478/catitems/20230127_105657-9a8dc1fd2ef2f98b6bfe4b30aa3833be.jpeg?5055646",
+          "url": "/images/toy-products/3532684a527d807e9e43.jpeg",
+          "sha256": "3532684a527d807e9e43ae5e2d3eaab13b781347ade80373a29b225847e2f918"
+        },
+        {
+          "source_url": "https://site-1900478.mozfiles.com/files/1900478/catitems/20230127_105714-8253248fe7b3c64933e9ce4f4789bec6.jpeg?5055647",
+          "url": "/images/toy-products/cb217663d517e116bbf9.jpeg",
+          "sha256": "cb217663d517e116bbf9e656591f3eccb0da58a4ecc9ee281597505b22aea5b7"
+        },
+        {
+          "source_url": "https://site-1900478.mozfiles.com/files/1900478/catitems/20230127_105101-e9f55139fd50fc711fe7628853204774.jpeg?5055745",
+          "url": "/images/toy-products/4c25773225c518e697ef.jpeg",
+          "sha256": "4c25773225c518e697ef05da3ad39027b3ddfcf11761c1cbd0f50140cefc864d"
+        }
+      ]
+    },
+    {
+      "category": "zaki",
+      "external_id": "3381355",
+      "old_url": "https://www.lalu.lv/veikals/item/rotallietas/zaki/3381355/",
+      "api": {
+        "id": "3381355",
+        "name": "Mazs mīļš LaLu zilas krāsas rotaļu zaķēns! ",
+        "sku": "ZAĶ 3",
+        "brand": "LaLu",
+        "category": "Rotaļlietas  /Zaķi",
+        "price": 10,
+        "price_undiscounted": 10,
+        "currency": "EUR",
+        "weight": 0,
+        "stock": 1,
+        "variants": [
+          {
+            "id": "5879320",
+            "options": [
+              {
+                "title": "Rozā"
+              }
+            ],
+            "price": 10,
+            "price_undiscounted": 10,
+            "sku": "",
+            "stock": null,
+            "weight": null
+          },
+          {
+            "id": "5879321",
+            "options": [
+              {
+                "title": "Zils"
+              }
+            ],
+            "price": 10,
+            "price_undiscounted": 10,
+            "sku": "",
+            "stock": null,
+            "weight": null
+          },
+          {
+            "id": "5879322",
+            "options": [
+              {
+                "title": "Pelēks"
+              }
+            ],
+            "price": 10,
+            "price_undiscounted": 10,
+            "sku": "",
+            "stock": null,
+            "weight": null
+          },
+          {
+            "id": "5879323",
+            "options": [
+              {
+                "title": "Dzeltens"
+              }
+            ],
+            "price": 10,
+            "price_undiscounted": 10,
+            "sku": "",
+            "stock": null,
+            "weight": null
+          }
+        ]
+      },
+      "pictures": {
+        "cdn": "https://site-1900478.mozfiles.com/",
+        "item": [
+          {
+            "id": "5055712",
+            "url": "https://site-1900478.mozfiles.com/files/1900478/catitems/20230127_110336-2aa8f8b39eb56442259a5c7cd46c1c30.jpeg?5055712",
+            "thumb": "https://site-1900478.mozfiles.com/files/1900478/catitems/thumb/20230127_110336-2aa8f8b39eb56442259a5c7cd46c1c30.jpeg?5055712",
+            "size_set": {
+              "st": "files/1900478/catitems/thumb/20230127_110336-2aa8f8b39eb56442259a5c7cd46c1c30.jpeg?5055712",
+              "m": "files/1900478/catitems/20230127_110336-2aa8f8b39eb56442259a5c7cd46c1c30.jpeg?5055712"
+            }
+          },
+          {
+            "id": "5055713",
+            "url": "https://site-1900478.mozfiles.com/files/1900478/catitems/20230127_110338-80b81c9b23df815018073578c84b65e3.jpeg?5055713",
+            "thumb": "https://site-1900478.mozfiles.com/files/1900478/catitems/thumb/20230127_110338-80b81c9b23df815018073578c84b65e3.jpeg?5055713",
+            "size_set": {
+              "st": "files/1900478/catitems/thumb/20230127_110338-80b81c9b23df815018073578c84b65e3.jpeg?5055713",
+              "m": "files/1900478/catitems/20230127_110338-80b81c9b23df815018073578c84b65e3.jpeg?5055713"
+            }
+          },
+          {
+            "id": "5055714",
+            "url": "https://site-1900478.mozfiles.com/files/1900478/catitems/20230127_110341-36bb0dadf03169ced624b775a1642658.jpeg?5055714",
+            "thumb": "https://site-1900478.mozfiles.com/files/1900478/catitems/thumb/20230127_110341-36bb0dadf03169ced624b775a1642658.jpeg?5055714",
+            "size_set": {
+              "st": "files/1900478/catitems/thumb/20230127_110341-36bb0dadf03169ced624b775a1642658.jpeg?5055714",
+              "m": "files/1900478/catitems/20230127_110341-36bb0dadf03169ced624b775a1642658.jpeg?5055714"
+            }
+          },
+          {
+            "id": "5055715",
+            "url": "https://site-1900478.mozfiles.com/files/1900478/catitems/20230127_110347-36e69a82dce04e9e57808a021f246e4b.jpeg?5055715",
+            "thumb": "https://site-1900478.mozfiles.com/files/1900478/catitems/thumb/20230127_110347-36e69a82dce04e9e57808a021f246e4b.jpeg?5055715",
+            "size_set": {
+              "st": "files/1900478/catitems/thumb/20230127_110347-36e69a82dce04e9e57808a021f246e4b.jpeg?5055715",
+              "m": "files/1900478/catitems/20230127_110347-36e69a82dce04e9e57808a021f246e4b.jpeg?5055715"
+            }
+          },
+          {
+            "id": "5055716",
+            "url": "https://site-1900478.mozfiles.com/files/1900478/catitems/20230127_110349-6a17dfa7780ed37b1b8227bcb7bb7175.jpeg?5055716",
+            "thumb": "https://site-1900478.mozfiles.com/files/1900478/catitems/thumb/20230127_110349-6a17dfa7780ed37b1b8227bcb7bb7175.jpeg?5055716",
+            "size_set": {
+              "st": "files/1900478/catitems/thumb/20230127_110349-6a17dfa7780ed37b1b8227bcb7bb7175.jpeg?5055716",
+              "m": "files/1900478/catitems/20230127_110349-6a17dfa7780ed37b1b8227bcb7bb7175.jpeg?5055716"
+            }
+          },
+          {
+            "id": "5055717",
+            "url": "https://site-1900478.mozfiles.com/files/1900478/catitems/20230127_110407-f9e932ccc89ae98cbfbb0af1a21f54cd.jpeg?5055717",
+            "thumb": "https://site-1900478.mozfiles.com/files/1900478/catitems/thumb/20230127_110407-f9e932ccc89ae98cbfbb0af1a21f54cd.jpeg?5055717",
+            "size_set": {
+              "st": "files/1900478/catitems/thumb/20230127_110407-f9e932ccc89ae98cbfbb0af1a21f54cd.jpeg?5055717",
+              "m": "files/1900478/catitems/20230127_110407-f9e932ccc89ae98cbfbb0af1a21f54cd.jpeg?5055717"
+            }
+          },
+          {
+            "id": "5055718",
+            "url": "https://site-1900478.mozfiles.com/files/1900478/catitems/20230127_110409-c3933c9a8fd320e8a6b960098ff22bc3.jpeg?5055718",
+            "thumb": "https://site-1900478.mozfiles.com/files/1900478/catitems/thumb/20230127_110409-c3933c9a8fd320e8a6b960098ff22bc3.jpeg?5055718",
+            "size_set": {
+              "st": "files/1900478/catitems/thumb/20230127_110409-c3933c9a8fd320e8a6b960098ff22bc3.jpeg?5055718",
+              "m": "files/1900478/catitems/20230127_110409-c3933c9a8fd320e8a6b960098ff22bc3.jpeg?5055718"
+            }
+          }
+        ],
+        "variants": []
+      },
+      "description": "Skaisti zils zaķēns. Rūpīgs un kvalitatīvs roku darbs. Zaķītis gatavota no materiāla, kas paredzēts un drošs arī pavisam maziem bērniņiem, laikā, kad visu vēl gribas bāzt mutītē. Antialerģisks pildījums.\n\nRotaļlieta, suvenīrs. Garums aptuveni 13 cm.\n\nJa izvēlaties pasūtījumu saņemt dāvanu kārbiņā, tad to jūs saņemsiet jau iesaiņotu kā gatavu dāvanu, kastītē ar lodziņu. Jāpasūta atsevišķi.\n\nAtceries. Katrs no darbiem tiek darināts rokām, tādēļ var nedaudz atšķirties no redzamā, gadījumā, ja tas tiek gatavots tieši jums.\n\nDrošība un augsta kvalitāte ir LaLu radīto produktu prioritāte.\n\nKopšana: Liekam veļas maisiņā. Mazgā 30 grādos rokas /vilnas režīmā vai rokām. Pievieno dabīgam materiālam paredzētos veļas mazgāšanas līdzekļus.\n\nJa tevi interesē citas krāsas un to salikumi, droši dod ziņu. Pagatavošu tieši jums vēlamajās krāsās.\n\nEkrānā redzamais krāsu tonis dažreiz, mazliet var atšķirties no reālā izstrādājuma krāsu toņa, pircēja izmantojamo elektronisko ierīču īpatnību dēļ. www.lalu.lv",
+      "images": [
+        {
+          "source_url": "https://site-1900478.mozfiles.com/files/1900478/catitems/20230127_110336-2aa8f8b39eb56442259a5c7cd46c1c30.jpeg?5055712",
+          "url": "/images/toy-products/0a01c1f5c8df474ec445.jpeg",
+          "sha256": "0a01c1f5c8df474ec4450c4638afa707da221b310eb97840ebb5b8b34a81e32a"
+        },
+        {
+          "source_url": "https://site-1900478.mozfiles.com/files/1900478/catitems/20230127_110338-80b81c9b23df815018073578c84b65e3.jpeg?5055713",
+          "url": "/images/toy-products/3bb8b090ee344c42371f.jpeg",
+          "sha256": "3bb8b090ee344c42371f6b7cfef208492f2c2666cf7384b775389433e84e57be"
+        },
+        {
+          "source_url": "https://site-1900478.mozfiles.com/files/1900478/catitems/20230127_110341-36bb0dadf03169ced624b775a1642658.jpeg?5055714",
+          "url": "/images/toy-products/c7a3daf1564347072941.jpeg",
+          "sha256": "c7a3daf156434707294170c002c61727bb055729f44d9777ea76cb57d7b411bc"
+        },
+        {
+          "source_url": "https://site-1900478.mozfiles.com/files/1900478/catitems/20230127_110347-36e69a82dce04e9e57808a021f246e4b.jpeg?5055715",
+          "url": "/images/toy-products/a30b05a222405f6fb05c.jpeg",
+          "sha256": "a30b05a222405f6fb05c6745a1bba47d496874cbbb07359eef3bdf2a171a9ec8"
+        },
+        {
+          "source_url": "https://site-1900478.mozfiles.com/files/1900478/catitems/20230127_110349-6a17dfa7780ed37b1b8227bcb7bb7175.jpeg?5055716",
+          "url": "/images/toy-products/587c1765e714f79cae86.jpeg",
+          "sha256": "587c1765e714f79cae86f9a4529dddca7ed2cb097c807990d0ef7caaa7d5f7f7"
+        },
+        {
+          "source_url": "https://site-1900478.mozfiles.com/files/1900478/catitems/20230127_110407-f9e932ccc89ae98cbfbb0af1a21f54cd.jpeg?5055717",
+          "url": "/images/toy-products/9c0e5d5e8db980c23706.jpeg",
+          "sha256": "9c0e5d5e8db980c23706efd858dfba0b19c85e631b30e056004fd15dcee3eb2f"
+        },
+        {
+          "source_url": "https://site-1900478.mozfiles.com/files/1900478/catitems/20230127_110409-c3933c9a8fd320e8a6b960098ff22bc3.jpeg?5055718",
+          "url": "/images/toy-products/97da8e023fdebd1a5a2f.jpeg",
+          "sha256": "97da8e023fdebd1a5a2faddb01beeb5eb4d37678a6c5b0ad614b594759e6a814"
+        }
+      ]
+    },
+    {
+      "category": "zaki",
+      "external_id": "3381357",
+      "old_url": "https://www.lalu.lv/veikals/item/rotallietas/zaki/3381357/",
+      "api": {
+        "id": "3381357",
+        "name": "Mazs mīļš LaLu dzeltenas krāsas rotaļu zaķēns! ",
+        "sku": "ZAĶ 4",
+        "brand": "LaLu",
+        "category": "Rotaļlietas  /Zaķi",
+        "price": 10,
+        "price_undiscounted": 10,
+        "currency": "EUR",
+        "weight": 0,
+        "stock": 1,
+        "variants": [
+          {
+            "id": "5879324",
+            "options": [
+              {
+                "title": "Rozā"
+              }
+            ],
+            "price": 10,
+            "price_undiscounted": 10,
+            "sku": "",
+            "stock": null,
+            "weight": null
+          },
+          {
+            "id": "5879325",
+            "options": [
+              {
+                "title": "Zils"
+              }
+            ],
+            "price": 10,
+            "price_undiscounted": 10,
+            "sku": "",
+            "stock": null,
+            "weight": null
+          },
+          {
+            "id": "5879326",
+            "options": [
+              {
+                "title": "Pelēks"
+              }
+            ],
+            "price": 10,
+            "price_undiscounted": 10,
+            "sku": "",
+            "stock": null,
+            "weight": null
+          },
+          {
+            "id": "5879327",
+            "options": [
+              {
+                "title": "Dzeltens"
+              }
+            ],
+            "price": 10,
+            "price_undiscounted": 10,
+            "sku": "",
+            "stock": null,
+            "weight": null
+          }
+        ]
+      },
+      "pictures": {
+        "cdn": "https://site-1900478.mozfiles.com/",
+        "item": [
+          {
+            "id": "5055726",
+            "url": "https://site-1900478.mozfiles.com/files/1900478/catitems/20230127_110609-8e51971e22470b3d2a895b972bafe275.jpeg?5055726",
+            "thumb": "https://site-1900478.mozfiles.com/files/1900478/catitems/thumb/20230127_110609-8e51971e22470b3d2a895b972bafe275.jpeg?5055726",
+            "size_set": {
+              "st": "files/1900478/catitems/thumb/20230127_110609-8e51971e22470b3d2a895b972bafe275.jpeg?5055726",
+              "m": "files/1900478/catitems/20230127_110609-8e51971e22470b3d2a895b972bafe275.jpeg?5055726"
+            }
+          },
+          {
+            "id": "5055723",
+            "url": "https://site-1900478.mozfiles.com/files/1900478/catitems/20230127_110559-a31f9e865e3a22ee3478ec86dbba5c45.jpeg?5055723",
+            "thumb": "https://site-1900478.mozfiles.com/files/1900478/catitems/thumb/20230127_110559-a31f9e865e3a22ee3478ec86dbba5c45.jpeg?5055723",
+            "size_set": {
+              "st": "files/1900478/catitems/thumb/20230127_110559-a31f9e865e3a22ee3478ec86dbba5c45.jpeg?5055723",
+              "m": "files/1900478/catitems/20230127_110559-a31f9e865e3a22ee3478ec86dbba5c45.jpeg?5055723"
+            }
+          },
+          {
+            "id": "5055724",
+            "url": "https://site-1900478.mozfiles.com/files/1900478/catitems/20230127_110602-d1f51d54be0ba529fb3461406330d844.jpeg?5055724",
+            "thumb": "https://site-1900478.mozfiles.com/files/1900478/catitems/thumb/20230127_110602-d1f51d54be0ba529fb3461406330d844.jpeg?5055724",
+            "size_set": {
+              "st": "files/1900478/catitems/thumb/20230127_110602-d1f51d54be0ba529fb3461406330d844.jpeg?5055724",
+              "m": "files/1900478/catitems/20230127_110602-d1f51d54be0ba529fb3461406330d844.jpeg?5055724"
+            }
+          },
+          {
+            "id": "5055725",
+            "url": "https://site-1900478.mozfiles.com/files/1900478/catitems/20230127_110606-ddd730b8179ee4b99fb9664f503b2e8c.jpeg?5055725",
+            "thumb": "https://site-1900478.mozfiles.com/files/1900478/catitems/thumb/20230127_110606-ddd730b8179ee4b99fb9664f503b2e8c.jpeg?5055725",
+            "size_set": {
+              "st": "files/1900478/catitems/thumb/20230127_110606-ddd730b8179ee4b99fb9664f503b2e8c.jpeg?5055725",
+              "m": "files/1900478/catitems/20230127_110606-ddd730b8179ee4b99fb9664f503b2e8c.jpeg?5055725"
+            }
+          },
+          {
+            "id": "5055727",
+            "url": "https://site-1900478.mozfiles.com/files/1900478/catitems/20230127_110618-ce5f93b7f0050810551d00e85819eaf4.jpeg?5055727",
+            "thumb": "https://site-1900478.mozfiles.com/files/1900478/catitems/thumb/20230127_110618-ce5f93b7f0050810551d00e85819eaf4.jpeg?5055727",
+            "size_set": {
+              "st": "files/1900478/catitems/thumb/20230127_110618-ce5f93b7f0050810551d00e85819eaf4.jpeg?5055727",
+              "m": "files/1900478/catitems/20230127_110618-ce5f93b7f0050810551d00e85819eaf4.jpeg?5055727"
+            }
+          },
+          {
+            "id": "5055728",
+            "url": "https://site-1900478.mozfiles.com/files/1900478/catitems/20230127_110648-5f57bc4e6b85f3056d6f41aff411a35a.jpeg?5055728",
+            "thumb": "https://site-1900478.mozfiles.com/files/1900478/catitems/thumb/20230127_110648-5f57bc4e6b85f3056d6f41aff411a35a.jpeg?5055728",
+            "size_set": {
+              "st": "files/1900478/catitems/thumb/20230127_110648-5f57bc4e6b85f3056d6f41aff411a35a.jpeg?5055728",
+              "m": "files/1900478/catitems/20230127_110648-5f57bc4e6b85f3056d6f41aff411a35a.jpeg?5055728"
+            }
+          },
+          {
+            "id": "5055729",
+            "url": "https://site-1900478.mozfiles.com/files/1900478/catitems/20230127_110655-7ec30d50913302edeb516a42770237c2.jpeg?5055729",
+            "thumb": "https://site-1900478.mozfiles.com/files/1900478/catitems/thumb/20230127_110655-7ec30d50913302edeb516a42770237c2.jpeg?5055729",
+            "size_set": {
+              "st": "files/1900478/catitems/thumb/20230127_110655-7ec30d50913302edeb516a42770237c2.jpeg?5055729",
+              "m": "files/1900478/catitems/20230127_110655-7ec30d50913302edeb516a42770237c2.jpeg?5055729"
+            }
+          },
+          {
+            "id": "5055746",
+            "url": "https://site-1900478.mozfiles.com/files/1900478/catitems/20230127_105101-d45b8c81a2db0fbf748ea5fdeb59af7a.jpeg?5055746",
+            "thumb": "https://site-1900478.mozfiles.com/files/1900478/catitems/thumb/20230127_105101-d45b8c81a2db0fbf748ea5fdeb59af7a.jpeg?5055746",
+            "size_set": {
+              "st": "files/1900478/catitems/thumb/20230127_105101-d45b8c81a2db0fbf748ea5fdeb59af7a.jpeg?5055746",
+              "m": "files/1900478/catitems/20230127_105101-d45b8c81a2db0fbf748ea5fdeb59af7a.jpeg?5055746"
+            }
+          }
+        ],
+        "variants": []
+      },
+      "description": "Skaisti dzeltens saules krāsas zaķēns. Rūpīgs un kvalitatīvs roku darbs. Zaķītis gatavota no materiāla, kas paredzēts un drošs arī pavisam maziem bērniņiem, laikā, kad visu vēl gribas bāzt mutītē. Antialerģisks pildījums.\n\nRotaļlieta, suvenīrs. Garums aptuveni 13 cm.\n\nJa izvēlaties pasūtījumu saņemt dāvanu kārbiņā, tad to jūs saņemsiet jau iesaiņotu kā gatavu dāvanu, kastītē ar lodziņu. Jāpasūta atsevišķi.\n\nAtceries. Katrs no darbiem tiek darināts rokām, tādēļ var nedaudz atšķirties no redzamā, gadījumā, ja tas tiek gatavots tieši jums.\n\nDrošība un augsta kvalitāte ir LaLu radīto produktu prioritāte.\n\nKopšana: Liekam veļas maisiņā. Mazgā 30 grādos rokas /vilnas režīmā vai rokām. Pievieno dabīgam materiālam paredzētos veļas mazgāšanas līdzekļus.\n\nJa tevi interesē citas krāsas un to salikumi, droši dod ziņu. Pagatavošu tieši jums vēlamajās krāsās.\n\nEkrānā redzamais krāsu tonis dažreiz, mazliet var atšķirties no reālā izstrādājuma krāsu toņa, pircēja izmantojamo elektronisko ierīču īpatnību dēļ. www.lalu.lv",
+      "images": [
+        {
+          "source_url": "https://site-1900478.mozfiles.com/files/1900478/catitems/20230127_110609-8e51971e22470b3d2a895b972bafe275.jpeg?5055726",
+          "url": "/images/toy-products/0ac522955576c48558ac.jpeg",
+          "sha256": "0ac522955576c48558ace95f475de1e7b6320191447c1539cf9088328649cc59"
+        },
+        {
+          "source_url": "https://site-1900478.mozfiles.com/files/1900478/catitems/20230127_110559-a31f9e865e3a22ee3478ec86dbba5c45.jpeg?5055723",
+          "url": "/images/toy-products/b82f597457dd56078ae4.jpeg",
+          "sha256": "b82f597457dd56078ae453e2fe5d8edeb6e42f8c1c79a127da995256c034f8c5"
+        },
+        {
+          "source_url": "https://site-1900478.mozfiles.com/files/1900478/catitems/20230127_110602-d1f51d54be0ba529fb3461406330d844.jpeg?5055724",
+          "url": "/images/toy-products/63734c4c19720cd257b0.jpeg",
+          "sha256": "63734c4c19720cd257b00e4462871bbe710c21fd91ce69b3be286c656b4057c0"
+        },
+        {
+          "source_url": "https://site-1900478.mozfiles.com/files/1900478/catitems/20230127_110606-ddd730b8179ee4b99fb9664f503b2e8c.jpeg?5055725",
+          "url": "/images/toy-products/1e29f43d8ae0c6c3b87c.jpeg",
+          "sha256": "1e29f43d8ae0c6c3b87c6e23b49d9091f97aedd9077bf0747970623f580118fb"
+        },
+        {
+          "source_url": "https://site-1900478.mozfiles.com/files/1900478/catitems/20230127_110618-ce5f93b7f0050810551d00e85819eaf4.jpeg?5055727",
+          "url": "/images/toy-products/6fe85823877ac4273d56.jpeg",
+          "sha256": "6fe85823877ac4273d561cc07fb86653a72a3809315f07f526b963f20a08de6e"
+        },
+        {
+          "source_url": "https://site-1900478.mozfiles.com/files/1900478/catitems/20230127_110648-5f57bc4e6b85f3056d6f41aff411a35a.jpeg?5055728",
+          "url": "/images/toy-products/124383c7a74533de523c.jpeg",
+          "sha256": "124383c7a74533de523c2be10486235280c1964459a120da3beb9bffff746b55"
+        },
+        {
+          "source_url": "https://site-1900478.mozfiles.com/files/1900478/catitems/20230127_110655-7ec30d50913302edeb516a42770237c2.jpeg?5055729",
+          "url": "/images/toy-products/62e953848bbe4a1ffa72.jpeg",
+          "sha256": "62e953848bbe4a1ffa720d5f6bb195642f636bb4fdec21509af948614e1a18ec"
+        },
+        {
+          "source_url": "https://site-1900478.mozfiles.com/files/1900478/catitems/20230127_105101-d45b8c81a2db0fbf748ea5fdeb59af7a.jpeg?5055746",
+          "url": "/images/toy-products/4c25773225c518e697ef.jpeg",
+          "sha256": "4c25773225c518e697ef05da3ad39027b3ddfcf11761c1cbd0f50140cefc864d"
+        }
+      ]
+    },
+    {
+      "category": "zaki",
+      "external_id": "3381363",
+      "old_url": "https://www.lalu.lv/veikals/item/rotallietas/zaki/mazs-mils-lalu-maigi-roza-krasas-rotalu-zakens/",
+      "api": {
+        "id": "3381363",
+        "name": "Mazs mīļš LaLu maigi rozā krāsas rotaļu zaķēns! ",
+        "sku": "ZAĶ 5",
+        "brand": "LaLu",
+        "category": "Rotaļlietas  /Zaķi",
+        "price": 10,
+        "price_undiscounted": 10,
+        "currency": "EUR",
+        "weight": 0,
+        "stock": 1,
+        "variants": [
+          {
+            "id": "5879328",
+            "options": [
+              {
+                "title": "Rozā"
+              }
+            ],
+            "price": 10,
+            "price_undiscounted": 10,
+            "sku": "",
+            "stock": null,
+            "weight": null
+          },
+          {
+            "id": "5879329",
+            "options": [
+              {
+                "title": "Zils"
+              }
+            ],
+            "price": 10,
+            "price_undiscounted": 10,
+            "sku": "",
+            "stock": null,
+            "weight": null
+          },
+          {
+            "id": "5879330",
+            "options": [
+              {
+                "title": "Pelēks"
+              }
+            ],
+            "price": 10,
+            "price_undiscounted": 10,
+            "sku": "",
+            "stock": null,
+            "weight": null
+          },
+          {
+            "id": "5879331",
+            "options": [
+              {
+                "title": "Dzeltens"
+              }
+            ],
+            "price": 10,
+            "price_undiscounted": 10,
+            "sku": "",
+            "stock": null,
+            "weight": null
+          }
+        ]
+      },
+      "pictures": {
+        "cdn": "https://site-1900478.mozfiles.com/",
+        "item": [
+          {
+            "id": "5055730",
+            "url": "https://site-1900478.mozfiles.com/files/1900478/catitems/20230127_110503-72a706ecb1bb9e6dea7c28c2d3b752ff.jpeg?5055730",
+            "thumb": "https://site-1900478.mozfiles.com/files/1900478/catitems/thumb/20230127_110503-72a706ecb1bb9e6dea7c28c2d3b752ff.jpeg?5055730",
+            "size_set": {
+              "st": "files/1900478/catitems/thumb/20230127_110503-72a706ecb1bb9e6dea7c28c2d3b752ff.jpeg?5055730",
+              "m": "files/1900478/catitems/20230127_110503-72a706ecb1bb9e6dea7c28c2d3b752ff.jpeg?5055730"
+            }
+          },
+          {
+            "id": "5055731",
+            "url": "https://site-1900478.mozfiles.com/files/1900478/catitems/20230127_110447-7fabfcf6a87d731eb4ffbbc8aa891af1.jpeg?5055731",
+            "thumb": "https://site-1900478.mozfiles.com/files/1900478/catitems/thumb/20230127_110447-7fabfcf6a87d731eb4ffbbc8aa891af1.jpeg?5055731",
+            "size_set": {
+              "st": "files/1900478/catitems/thumb/20230127_110447-7fabfcf6a87d731eb4ffbbc8aa891af1.jpeg?5055731",
+              "m": "files/1900478/catitems/20230127_110447-7fabfcf6a87d731eb4ffbbc8aa891af1.jpeg?5055731"
+            }
+          },
+          {
+            "id": "5055732",
+            "url": "https://site-1900478.mozfiles.com/files/1900478/catitems/20230127_110443-42c84607625ff88fca5ca645c847a9a9.jpeg?5055732",
+            "thumb": "https://site-1900478.mozfiles.com/files/1900478/catitems/thumb/20230127_110443-42c84607625ff88fca5ca645c847a9a9.jpeg?5055732",
+            "size_set": {
+              "st": "files/1900478/catitems/thumb/20230127_110443-42c84607625ff88fca5ca645c847a9a9.jpeg?5055732",
+              "m": "files/1900478/catitems/20230127_110443-42c84607625ff88fca5ca645c847a9a9.jpeg?5055732"
+            }
+          },
+          {
+            "id": "5055733",
+            "url": "https://site-1900478.mozfiles.com/files/1900478/catitems/20230127_110457-40113c444f896f54bb9bba84f1ca65b1.jpeg?5055733",
+            "thumb": "https://site-1900478.mozfiles.com/files/1900478/catitems/thumb/20230127_110457-40113c444f896f54bb9bba84f1ca65b1.jpeg?5055733",
+            "size_set": {
+              "st": "files/1900478/catitems/thumb/20230127_110457-40113c444f896f54bb9bba84f1ca65b1.jpeg?5055733",
+              "m": "files/1900478/catitems/20230127_110457-40113c444f896f54bb9bba84f1ca65b1.jpeg?5055733"
+            }
+          },
+          {
+            "id": "5055734",
+            "url": "https://site-1900478.mozfiles.com/files/1900478/catitems/20230127_110459-56c7da17dde2437a23e690769339b2c9.jpeg?5055734",
+            "thumb": "https://site-1900478.mozfiles.com/files/1900478/catitems/thumb/20230127_110459-56c7da17dde2437a23e690769339b2c9.jpeg?5055734",
+            "size_set": {
+              "st": "files/1900478/catitems/thumb/20230127_110459-56c7da17dde2437a23e690769339b2c9.jpeg?5055734",
+              "m": "files/1900478/catitems/20230127_110459-56c7da17dde2437a23e690769339b2c9.jpeg?5055734"
+            }
+          },
+          {
+            "id": "5055735",
+            "url": "https://site-1900478.mozfiles.com/files/1900478/catitems/20230127_110520-cef59dd224fe6c0faccda03b4e7307c4.jpeg?5055735",
+            "thumb": "https://site-1900478.mozfiles.com/files/1900478/catitems/thumb/20230127_110520-cef59dd224fe6c0faccda03b4e7307c4.jpeg?5055735",
+            "size_set": {
+              "st": "files/1900478/catitems/thumb/20230127_110520-cef59dd224fe6c0faccda03b4e7307c4.jpeg?5055735",
+              "m": "files/1900478/catitems/20230127_110520-cef59dd224fe6c0faccda03b4e7307c4.jpeg?5055735"
+            }
+          },
+          {
+            "id": "5055747",
+            "url": "https://site-1900478.mozfiles.com/files/1900478/catitems/20230127_105101-9262c8cd019b5473ac6b21fe769092d1.jpeg?5055747",
+            "thumb": "https://site-1900478.mozfiles.com/files/1900478/catitems/thumb/20230127_105101-9262c8cd019b5473ac6b21fe769092d1.jpeg?5055747",
+            "size_set": {
+              "st": "files/1900478/catitems/thumb/20230127_105101-9262c8cd019b5473ac6b21fe769092d1.jpeg?5055747",
+              "m": "files/1900478/catitems/20230127_105101-9262c8cd019b5473ac6b21fe769092d1.jpeg?5055747"
+            }
+          }
+        ],
+        "variants": []
+      },
+      "description": "Skaisti rozā krāsas zaķēns. Rūpīgs un kvalitatīvs roku darbs. Zaķītis gatavota no materiāla, kas paredzēts un drošs arī pavisam maziem bērniņiem, laikā, kad visu vēl gribas bāzt mutītē. Antialerģisks pildījums.\n\nRotaļlieta, suvenīrs. Garums aptuveni 13 cm.\n\nJa izvēlaties pasūtījumu saņemt dāvanu kārbiņā, tad to jūs saņemsiet jau iesaiņotu kā gatavu dāvanu, kastītē ar lodziņu. Jāpasūta atsevišķi.\n\nAtceries. Katrs no darbiem tiek darināts rokām, tādēļ var nedaudz atšķirties no redzamā, gadījumā, ja tas tiek gatavots tieši jums.\n\nDrošība un augsta kvalitāte ir LaLu radīto produktu prioritāte.\n\nKopšana: Liekam veļas maisiņā. Mazgā 30 grādos rokas /vilnas režīmā vai rokām. Pievieno dabīgam materiālam paredzētos veļas mazgāšanas līdzekļus.\n\nJa tevi interesē citas krāsas un to salikumi, droši dod ziņu. Pagatavošu tieši jums vēlamajās krāsās.\n\nEkrānā redzamais krāsu tonis dažreiz, mazliet var atšķirties no reālā izstrādājuma krāsu toņa, pircēja izmantojamo elektronisko ierīču īpatnību dēļ. www.lalu.lv",
+      "images": [
+        {
+          "source_url": "https://site-1900478.mozfiles.com/files/1900478/catitems/20230127_110503-72a706ecb1bb9e6dea7c28c2d3b752ff.jpeg?5055730",
+          "url": "/images/toy-products/67b92b93efb51cd4786d.jpeg",
+          "sha256": "67b92b93efb51cd4786d19ab5f9ac988330b19c3859a5058264309c25f099f62"
+        },
+        {
+          "source_url": "https://site-1900478.mozfiles.com/files/1900478/catitems/20230127_110447-7fabfcf6a87d731eb4ffbbc8aa891af1.jpeg?5055731",
+          "url": "/images/toy-products/1e95213c5bffda46a92f.jpeg",
+          "sha256": "1e95213c5bffda46a92ff75a41f5e681e8c554aa0c38ea610da93d3e85d1de21"
+        },
+        {
+          "source_url": "https://site-1900478.mozfiles.com/files/1900478/catitems/20230127_110443-42c84607625ff88fca5ca645c847a9a9.jpeg?5055732",
+          "url": "/images/toy-products/c883512a1680a80a4a08.jpeg",
+          "sha256": "c883512a1680a80a4a08e875998e5ca83b7584ffae9e27bd829a2d468f32f8c9"
+        },
+        {
+          "source_url": "https://site-1900478.mozfiles.com/files/1900478/catitems/20230127_110457-40113c444f896f54bb9bba84f1ca65b1.jpeg?5055733",
+          "url": "/images/toy-products/a1a7f97b2ce50aa2b259.jpeg",
+          "sha256": "a1a7f97b2ce50aa2b259a9627aebf1f0ab84576b26ef720943146671a58f05d4"
+        },
+        {
+          "source_url": "https://site-1900478.mozfiles.com/files/1900478/catitems/20230127_110459-56c7da17dde2437a23e690769339b2c9.jpeg?5055734",
+          "url": "/images/toy-products/80dfd8f611b4f994975d.jpeg",
+          "sha256": "80dfd8f611b4f994975d0b59cfcddf04a4e9d9fbcd342f8b778579e28370fa57"
+        },
+        {
+          "source_url": "https://site-1900478.mozfiles.com/files/1900478/catitems/20230127_110520-cef59dd224fe6c0faccda03b4e7307c4.jpeg?5055735",
+          "url": "/images/toy-products/cd5ec283b1c500d03814.jpeg",
+          "sha256": "cd5ec283b1c500d0381423bb669bc78512b805f3b1e0b35b41cad91ea7b54398"
+        },
+        {
+          "source_url": "https://site-1900478.mozfiles.com/files/1900478/catitems/20230127_105101-9262c8cd019b5473ac6b21fe769092d1.jpeg?5055747",
+          "url": "/images/toy-products/4c25773225c518e697ef.jpeg",
+          "sha256": "4c25773225c518e697ef05da3ad39027b3ddfcf11761c1cbd0f50140cefc864d"
+        }
+      ]
+    },
+    {
+      "category": "zaki",
+      "external_id": "3682395",
+      "old_url": "https://www.lalu.lv/veikals/item/rotallietas/zaki/zaku-meitenite-roza-kleitina-viegli-rokas-tverama-mazgajama-nepukojas-rotal/",
+      "api": {
+        "id": "3682395",
+        "name": "Zaķu meitenīte rozā kleitiņā. Viegli rokās tverama, mazgājama, nepūkojas. Rotaļlieta mazajiem. ",
+        "sku": "ZAĶI R",
+        "brand": "LaLu",
+        "category": "Rotaļlietas  /Zaķi",
+        "price": 15,
+        "price_undiscounted": 15,
+        "currency": "EUR",
+        "weight": 0,
+        "stock": null,
+        "variants": [
+          {
+            "id": "6466344",
+            "options": [
+              {
+                "title": "Bez dāvanu kastītes"
+              }
+            ],
+            "price": 15,
+            "price_undiscounted": 15,
+            "sku": "",
+            "stock": null,
+            "weight": null
+          },
+          {
+            "id": "6466345",
+            "options": [
+              {
+                "title": "Ar dāvanu kastīti"
+              }
+            ],
+            "price": 18,
+            "price_undiscounted": 18,
+            "sku": "",
+            "stock": null,
+            "weight": null
+          }
+        ]
+      },
+      "pictures": {
+        "cdn": "https://site-1900478.mozfiles.com/",
+        "item": [
+          {
+            "id": "5695649",
+            "url": "https://site-1900478.mozfiles.com/files/1900478/catitems/20231102_124500-3b3627aadc211f0d84f36dd5f055077d.jpg?5695649",
+            "thumb": "https://site-1900478.mozfiles.com/files/1900478/catitems/thumb/20231102_124500-3b3627aadc211f0d84f36dd5f055077d.jpg?5695649",
+            "size_set": {
+              "st": "files/1900478/catitems/thumb/20231102_124500-3b3627aadc211f0d84f36dd5f055077d.jpg?5695649",
+              "m": "files/1900478/catitems/20231102_124500-3b3627aadc211f0d84f36dd5f055077d.jpg?5695649"
+            }
+          },
+          {
+            "id": "5695650",
+            "url": "https://site-1900478.mozfiles.com/files/1900478/catitems/20231102_124502-4418e5b08f82e5d030e3b4bb465c7bbe.jpg?5695650",
+            "thumb": "https://site-1900478.mozfiles.com/files/1900478/catitems/thumb/20231102_124502-4418e5b08f82e5d030e3b4bb465c7bbe.jpg?5695650",
+            "size_set": {
+              "st": "files/1900478/catitems/thumb/20231102_124502-4418e5b08f82e5d030e3b4bb465c7bbe.jpg?5695650",
+              "m": "files/1900478/catitems/20231102_124502-4418e5b08f82e5d030e3b4bb465c7bbe.jpg?5695650"
+            }
+          },
+          {
+            "id": "5695651",
+            "url": "https://site-1900478.mozfiles.com/files/1900478/catitems/20231102_124506-e604d01f8b7f31e7b048ef9e22259b0f.jpg?5695651",
+            "thumb": "https://site-1900478.mozfiles.com/files/1900478/catitems/thumb/20231102_124506-e604d01f8b7f31e7b048ef9e22259b0f.jpg?5695651",
+            "size_set": {
+              "st": "files/1900478/catitems/thumb/20231102_124506-e604d01f8b7f31e7b048ef9e22259b0f.jpg?5695651",
+              "m": "files/1900478/catitems/20231102_124506-e604d01f8b7f31e7b048ef9e22259b0f.jpg?5695651"
+            }
+          },
+          {
+            "id": "5695652",
+            "url": "https://site-1900478.mozfiles.com/files/1900478/catitems/20231102_124514-5e1d8cc1842cde06d70050961e29e86c.jpg?5695652",
+            "thumb": "https://site-1900478.mozfiles.com/files/1900478/catitems/thumb/20231102_124514-5e1d8cc1842cde06d70050961e29e86c.jpg?5695652",
+            "size_set": {
+              "st": "files/1900478/catitems/thumb/20231102_124514-5e1d8cc1842cde06d70050961e29e86c.jpg?5695652",
+              "m": "files/1900478/catitems/20231102_124514-5e1d8cc1842cde06d70050961e29e86c.jpg?5695652"
+            }
+          },
+          {
+            "id": "5695653",
+            "url": "https://site-1900478.mozfiles.com/files/1900478/catitems/20231102_124524-3b44f4cee9e0e2277b3795712e8f6ad5.jpg?5695653",
+            "thumb": "https://site-1900478.mozfiles.com/files/1900478/catitems/thumb/20231102_124524-3b44f4cee9e0e2277b3795712e8f6ad5.jpg?5695653",
+            "size_set": {
+              "st": "files/1900478/catitems/thumb/20231102_124524-3b44f4cee9e0e2277b3795712e8f6ad5.jpg?5695653",
+              "m": "files/1900478/catitems/20231102_124524-3b44f4cee9e0e2277b3795712e8f6ad5.jpg?5695653"
+            }
+          },
+          {
+            "id": "5695654",
+            "url": "https://site-1900478.mozfiles.com/files/1900478/catitems/20231102_124525-bb2a8d11004ccebf95d2fa69a0853ff9.jpg?5695654",
+            "thumb": "https://site-1900478.mozfiles.com/files/1900478/catitems/thumb/20231102_124525-bb2a8d11004ccebf95d2fa69a0853ff9.jpg?5695654",
+            "size_set": {
+              "st": "files/1900478/catitems/thumb/20231102_124525-bb2a8d11004ccebf95d2fa69a0853ff9.jpg?5695654",
+              "m": "files/1900478/catitems/20231102_124525-bb2a8d11004ccebf95d2fa69a0853ff9.jpg?5695654"
+            }
+          },
+          {
+            "id": "5695655",
+            "url": "https://site-1900478.mozfiles.com/files/1900478/catitems/20231102_124558-94c34c0371b8fd95757abef9e17847a8.jpg?5695655",
+            "thumb": "https://site-1900478.mozfiles.com/files/1900478/catitems/thumb/20231102_124558-94c34c0371b8fd95757abef9e17847a8.jpg?5695655",
+            "size_set": {
+              "st": "files/1900478/catitems/thumb/20231102_124558-94c34c0371b8fd95757abef9e17847a8.jpg?5695655",
+              "m": "files/1900478/catitems/20231102_124558-94c34c0371b8fd95757abef9e17847a8.jpg?5695655"
+            }
+          },
+          {
+            "id": "5695656",
+            "url": "https://site-1900478.mozfiles.com/files/1900478/catitems/20231102_124606-28245592d3cba2d44bb42b7817557bfd.jpg?5695656",
+            "thumb": "https://site-1900478.mozfiles.com/files/1900478/catitems/thumb/20231102_124606-28245592d3cba2d44bb42b7817557bfd.jpg?5695656",
+            "size_set": {
+              "st": "files/1900478/catitems/thumb/20231102_124606-28245592d3cba2d44bb42b7817557bfd.jpg?5695656",
+              "m": "files/1900478/catitems/20231102_124606-28245592d3cba2d44bb42b7817557bfd.jpg?5695656"
+            }
+          }
+        ],
+        "variants": []
+      },
+      "description": "Skaista roku radīta zaķu meitenīte kleitiņā. Tā iepriecinās gan lielu, gan mazu. Rūpīgs un kvalitatīvs roku darbs. Rotaļlieta katram mirklim, raudzību, kristību un citu skaistu notikumu dāvana. Pildīta ar antialerģisku pildījumu.\n\nJa izvēlaties pasūtījumu saņemt dāvanu kārbiņā, tad to jūs saņemsiet jau iesaiņotu kā gatavu dāvanu kastītē ar lodziņu..\n\nAtceries. Katrs no darbiem tiek darināts rokām, tādēļ var nedaudz atšķirties no redzamā, gadījumā, ja tas tiek gatavots tieši jums. Ja vēlies citās krāsās, sazinies.\n\nDrošība un augsta kvalitāte ir LaLu radīto produktu prioritāte.\n\nRotaļlieta, suvenīrs. Garums aptuveni 16 - 17 cm.\n\nKopšana: Liekam veļas maisiņā. Mazgā 30 grādos rokas /vilnas režīmā vai rokām. Pievieno dabīgam materiālam paredzētos veļas mazgāšanas līdzekļus.\n\nEkrānā redzamais krāsu tonis dažreiz, mazliet var atšķirties no reālā izstrādājuma krāsu toņa, pircēja izmantojamo elektronisko ierīču īpatnību dēļ.\n\nwww.lalu.lv\n\nhttps://www.facebook.com/laludarbnica\n\nInstagram - darbnicalalu",
+      "images": [
+        {
+          "source_url": "https://site-1900478.mozfiles.com/files/1900478/catitems/20231102_124500-3b3627aadc211f0d84f36dd5f055077d.jpg?5695649",
+          "url": "/images/toy-products/283414517c49221dbe32.jpg",
+          "sha256": "283414517c49221dbe322e522ca548601b0edf51099f31048bdf4c363e1c54c1"
+        },
+        {
+          "source_url": "https://site-1900478.mozfiles.com/files/1900478/catitems/20231102_124502-4418e5b08f82e5d030e3b4bb465c7bbe.jpg?5695650",
+          "url": "/images/toy-products/900b324c3d109ba022be.jpg",
+          "sha256": "900b324c3d109ba022bef83f3fc03fb71b97cc2e5dd5ce4dcb3333deeda349f7"
+        },
+        {
+          "source_url": "https://site-1900478.mozfiles.com/files/1900478/catitems/20231102_124506-e604d01f8b7f31e7b048ef9e22259b0f.jpg?5695651",
+          "url": "/images/toy-products/91710093bb355cdeaf31.jpg",
+          "sha256": "91710093bb355cdeaf31d39add9f2c8971125b75fd4f747d0c50aff9a64c4a42"
+        },
+        {
+          "source_url": "https://site-1900478.mozfiles.com/files/1900478/catitems/20231102_124514-5e1d8cc1842cde06d70050961e29e86c.jpg?5695652",
+          "url": "/images/toy-products/476a807e9dce83e7d5f9.jpg",
+          "sha256": "476a807e9dce83e7d5f92cf45c6af0b1e91500845fc825469ea633d7f05d8cb2"
+        },
+        {
+          "source_url": "https://site-1900478.mozfiles.com/files/1900478/catitems/20231102_124524-3b44f4cee9e0e2277b3795712e8f6ad5.jpg?5695653",
+          "url": "/images/toy-products/bb5308f70d5260e5cd78.jpg",
+          "sha256": "bb5308f70d5260e5cd78eeb535ce8810920e7efe34d4bcd620a19a7204fff907"
+        },
+        {
+          "source_url": "https://site-1900478.mozfiles.com/files/1900478/catitems/20231102_124525-bb2a8d11004ccebf95d2fa69a0853ff9.jpg?5695654",
+          "url": "/images/toy-products/194304dd9f26daea086c.jpg",
+          "sha256": "194304dd9f26daea086caa7c5d484c2af4605df0e73a60bbd2eb627b712b4bee"
+        },
+        {
+          "source_url": "https://site-1900478.mozfiles.com/files/1900478/catitems/20231102_124558-94c34c0371b8fd95757abef9e17847a8.jpg?5695655",
+          "url": "/images/toy-products/4cfe6a54deb90e6d6e13.jpg",
+          "sha256": "4cfe6a54deb90e6d6e1382f239d239f4d965a8b5704c5e9d0a9a631b97229e96"
+        },
+        {
+          "source_url": "https://site-1900478.mozfiles.com/files/1900478/catitems/20231102_124606-28245592d3cba2d44bb42b7817557bfd.jpg?5695656",
+          "url": "/images/toy-products/dc5aeb3f332415517acc.jpg",
+          "sha256": "dc5aeb3f332415517acc6031ba03828982c1823ed81de4bfe9950fc0d970eeff"
+        }
+      ]
+    },
+    {
+      "category": "vardes",
+      "external_id": "2942620",
+      "old_url": "https://www.lalu.lv/veikals/item/rotallietas/vardes/maza-zala-vardite/",
+      "api": {
+        "id": "2942620",
+        "name": "LaLu mīksta rotaļlieta, zaļa varde \"Kvāka\"  kleitiņā. Rotaļlieta, suvenīrs - naudas un mīlestības simbols.    ",
+        "sku": "VARD 1 ",
+        "brand": "LaLu",
+        "category": "Rotaļlietas  /Vardes",
+        "price": 20,
+        "price_undiscounted": 20,
+        "currency": "EUR",
+        "weight": 0,
+        "stock": 1,
+        "variants": [
+          {
+            "id": "4932693",
+            "options": [
+              {
+                "title": "Ar brillēm bez dāvanu kastītes"
+              }
+            ],
+            "price": 17,
+            "price_undiscounted": 17,
+            "sku": "",
+            "stock": null,
+            "weight": null
+          },
+          {
+            "id": "4932694",
+            "options": [
+              {
+                "title": "Bez brillēm bez dāvanu kastītes"
+              }
+            ],
+            "price": 16,
+            "price_undiscounted": 16,
+            "sku": "",
+            "stock": null,
+            "weight": null
+          },
+          {
+            "id": "5762949",
+            "options": [
+              {
+                "title": "Bez brillēm ar dāvanu kastīti"
+              }
+            ],
+            "price": 18,
+            "price_undiscounted": 18,
+            "sku": "",
+            "stock": null,
+            "weight": null
+          },
+          {
+            "id": "5762950",
+            "options": [
+              {
+                "title": "Ar brillēm ar dāvanu kastīti"
+              }
+            ],
+            "price": 19,
+            "price_undiscounted": 19,
+            "sku": "",
+            "stock": null,
+            "weight": null
+          }
+        ]
+      },
+      "pictures": {
+        "cdn": "https://site-1900478.mozfiles.com/",
+        "item": [
+          {
+            "id": "4144609",
+            "url": "https://site-1900478.mozfiles.com/files/1900478/catitems/DSC_0090-f553ccf8cd1fd69deb7bf399bad4d7d5.JPG?4144609",
+            "thumb": "https://site-1900478.mozfiles.com/files/1900478/catitems/thumb/DSC_0090-f553ccf8cd1fd69deb7bf399bad4d7d5.JPG?4144609",
+            "size_set": {
+              "st": "files/1900478/catitems/thumb/DSC_0090-f553ccf8cd1fd69deb7bf399bad4d7d5.JPG?4144609",
+              "m": "files/1900478/catitems/DSC_0090-f553ccf8cd1fd69deb7bf399bad4d7d5.JPG?4144609"
+            }
+          },
+          {
+            "id": "4144607",
+            "url": "https://site-1900478.mozfiles.com/files/1900478/catitems/DSC_0087-98899ce9d7989aa73868f50125ebc914.JPG?4144607",
+            "thumb": "https://site-1900478.mozfiles.com/files/1900478/catitems/thumb/DSC_0087-98899ce9d7989aa73868f50125ebc914.JPG?4144607",
+            "size_set": {
+              "st": "files/1900478/catitems/thumb/DSC_0087-98899ce9d7989aa73868f50125ebc914.JPG?4144607",
+              "m": "files/1900478/catitems/DSC_0087-98899ce9d7989aa73868f50125ebc914.JPG?4144607"
+            }
+          },
+          {
+            "id": "4142638",
+            "url": "https://site-1900478.mozfiles.com/files/1900478/catitems/DSC_0159-cadc599c435c9639bb3e21fbcbd417dc.JPG?4142638",
+            "thumb": "https://site-1900478.mozfiles.com/files/1900478/catitems/thumb/DSC_0159-cadc599c435c9639bb3e21fbcbd417dc.JPG?4142638",
+            "size_set": {
+              "st": "files/1900478/catitems/thumb/DSC_0159-cadc599c435c9639bb3e21fbcbd417dc.JPG?4142638",
+              "m": "files/1900478/catitems/DSC_0159-cadc599c435c9639bb3e21fbcbd417dc.JPG?4142638"
+            }
+          },
+          {
+            "id": "4142639",
+            "url": "https://site-1900478.mozfiles.com/files/1900478/catitems/DSC_0160-625ba664a2abb6a4df15ed09108c5f6f.JPG?4142639",
+            "thumb": "https://site-1900478.mozfiles.com/files/1900478/catitems/thumb/DSC_0160-625ba664a2abb6a4df15ed09108c5f6f.JPG?4142639",
+            "size_set": {
+              "st": "files/1900478/catitems/thumb/DSC_0160-625ba664a2abb6a4df15ed09108c5f6f.JPG?4142639",
+              "m": "files/1900478/catitems/DSC_0160-625ba664a2abb6a4df15ed09108c5f6f.JPG?4142639"
+            }
+          },
+          {
+            "id": "4142640",
+            "url": "https://site-1900478.mozfiles.com/files/1900478/catitems/DSC_0161-aef745643063d580c8f48ab7949da871.JPG?4142640",
+            "thumb": "https://site-1900478.mozfiles.com/files/1900478/catitems/thumb/DSC_0161-aef745643063d580c8f48ab7949da871.JPG?4142640",
+            "size_set": {
+              "st": "files/1900478/catitems/thumb/DSC_0161-aef745643063d580c8f48ab7949da871.JPG?4142640",
+              "m": "files/1900478/catitems/DSC_0161-aef745643063d580c8f48ab7949da871.JPG?4142640"
+            }
+          },
+          {
+            "id": "4144606",
+            "url": "https://site-1900478.mozfiles.com/files/1900478/catitems/DSC_0086-fa3929e5d09e18188f016b1ce152a796.JPG?4144606",
+            "thumb": "https://site-1900478.mozfiles.com/files/1900478/catitems/thumb/DSC_0086-fa3929e5d09e18188f016b1ce152a796.JPG?4144606",
+            "size_set": {
+              "st": "files/1900478/catitems/thumb/DSC_0086-fa3929e5d09e18188f016b1ce152a796.JPG?4144606",
+              "m": "files/1900478/catitems/DSC_0086-fa3929e5d09e18188f016b1ce152a796.JPG?4144606"
+            }
+          },
+          {
+            "id": "4144605",
+            "url": "https://site-1900478.mozfiles.com/files/1900478/catitems/DSC_0089-269e2abd0689d5e2ec3e90ae563d122a.JPG?4144605",
+            "thumb": "https://site-1900478.mozfiles.com/files/1900478/catitems/thumb/DSC_0089-269e2abd0689d5e2ec3e90ae563d122a.JPG?4144605",
+            "size_set": {
+              "st": "files/1900478/catitems/thumb/DSC_0089-269e2abd0689d5e2ec3e90ae563d122a.JPG?4144605",
+              "m": "files/1900478/catitems/DSC_0089-269e2abd0689d5e2ec3e90ae563d122a.JPG?4144605"
+            }
+          },
+          {
+            "id": "4142641",
+            "url": "https://site-1900478.mozfiles.com/files/1900478/catitems/DSC_0162-36a216ddc67756d1ecf8cb85254987c4.JPG?4142641",
+            "thumb": "https://site-1900478.mozfiles.com/files/1900478/catitems/thumb/DSC_0162-36a216ddc67756d1ecf8cb85254987c4.JPG?4142641",
+            "size_set": {
+              "st": "files/1900478/catitems/thumb/DSC_0162-36a216ddc67756d1ecf8cb85254987c4.JPG?4142641",
+              "m": "files/1900478/catitems/DSC_0162-36a216ddc67756d1ecf8cb85254987c4.JPG?4142641"
+            }
+          },
+          {
+            "id": "4142642",
+            "url": "https://site-1900478.mozfiles.com/files/1900478/catitems/DSC_0164-bc0ab9d96205ead0cabc0ec7f9212e52.JPG?4142642",
+            "thumb": "https://site-1900478.mozfiles.com/files/1900478/catitems/thumb/DSC_0164-bc0ab9d96205ead0cabc0ec7f9212e52.JPG?4142642",
+            "size_set": {
+              "st": "files/1900478/catitems/thumb/DSC_0164-bc0ab9d96205ead0cabc0ec7f9212e52.JPG?4142642",
+              "m": "files/1900478/catitems/DSC_0164-bc0ab9d96205ead0cabc0ec7f9212e52.JPG?4142642"
+            }
+          },
+          {
+            "id": "4144608",
+            "url": "https://site-1900478.mozfiles.com/files/1900478/catitems/DSC_0088-206aeef070d84422d72fde7be67a5b78.JPG?4144608",
+            "thumb": "https://site-1900478.mozfiles.com/files/1900478/catitems/thumb/DSC_0088-206aeef070d84422d72fde7be67a5b78.JPG?4144608",
+            "size_set": {
+              "st": "files/1900478/catitems/thumb/DSC_0088-206aeef070d84422d72fde7be67a5b78.JPG?4144608",
+              "m": "files/1900478/catitems/DSC_0088-206aeef070d84422d72fde7be67a5b78.JPG?4144608"
+            }
+          },
+          {
+            "id": "4144610",
+            "url": "https://site-1900478.mozfiles.com/files/1900478/catitems/DSC_0093-b1c995376673e8893f6522316cafa6cd.JPG?4144610",
+            "thumb": "https://site-1900478.mozfiles.com/files/1900478/catitems/thumb/DSC_0093-b1c995376673e8893f6522316cafa6cd.JPG?4144610",
+            "size_set": {
+              "st": "files/1900478/catitems/thumb/DSC_0093-b1c995376673e8893f6522316cafa6cd.JPG?4144610",
+              "m": "files/1900478/catitems/DSC_0093-b1c995376673e8893f6522316cafa6cd.JPG?4144610"
+            }
+          }
+        ],
+        "variants": []
+      },
+      "description": "Maza, skaista, zaļa vardīte, kura iepriecinās gan lielu, gan pavisam mazu. Rūpīgs un kvalitatīvs roku darbs. Varde ir mīlestības un naudas simbols.\n\nRotaļlieta, suvenīrs. Garums aptuveni 22 - 23 cm, kokvilna, antialerģisks pildījums. Suvenīrs, dāvana, mīļlieta.\n\nJa izvēlaties pasūtījumu saņemt dāvanu kārbiņā, tad to jūs saņemsiet jau iesaiņotu kā gatavu dāvanu, kastītē ar lodziņu.\n\nAtceries. Katrs no darbiem tiek darināts rokām, tādēļ var nedaudz atšķirties no redzamā, gadījumā, ja tas tiek gatavots tieši jums.\n\nDrošība un augsta kvalitāte ir LaLu radīto produktu prioritāte.\n\nKopšana: Liekam veļas maisiņā. Mazgā 30 grādos rokas /vilnas režīmā. Pievieno dabīgam materiālam paredzētos veļas mazgāšanas līdzekļus vai rokām.\n\nJa tevi interesē citas krāsas un to salikumi, droši dod ziņu. Pagatavošu tieši jums vēlamajās krāsās.\n\nEkrānā redzamais krāsu tonis dažreiz, mazliet var atšķirties no reālā izstrādājuma krāsu toņa, pircēja izmantojamo elektronisko ierīču īpatnību dēļ. www.lalu.lv",
+      "images": [
+        {
+          "source_url": "https://site-1900478.mozfiles.com/files/1900478/catitems/DSC_0090-f553ccf8cd1fd69deb7bf399bad4d7d5.JPG?4144609",
+          "url": "/images/toy-products/1a51fe0d6c4b6281518a.jpg",
+          "sha256": "1a51fe0d6c4b6281518a4adde518085dd03a63d44a6d50e2752d4205d8162df1"
+        },
+        {
+          "source_url": "https://site-1900478.mozfiles.com/files/1900478/catitems/DSC_0087-98899ce9d7989aa73868f50125ebc914.JPG?4144607",
+          "url": "/images/toy-products/90731ca98c00f90a666e.jpg",
+          "sha256": "90731ca98c00f90a666e0bcbd4d3a209c69bdc7deec51ef852a1f99d385233ad"
+        },
+        {
+          "source_url": "https://site-1900478.mozfiles.com/files/1900478/catitems/DSC_0159-cadc599c435c9639bb3e21fbcbd417dc.JPG?4142638",
+          "url": "/images/toy-products/438e2af189ab2e393b9e.jpg",
+          "sha256": "438e2af189ab2e393b9e65495692581b1feb1b8c1bab7c9fef96e88f023eb630"
+        },
+        {
+          "source_url": "https://site-1900478.mozfiles.com/files/1900478/catitems/DSC_0160-625ba664a2abb6a4df15ed09108c5f6f.JPG?4142639",
+          "url": "/images/toy-products/402e4b54972117a3dbc7.jpg",
+          "sha256": "402e4b54972117a3dbc747b3b1faa3fffe3cc8e68e78ba9d64e99d0c46c7068a"
+        },
+        {
+          "source_url": "https://site-1900478.mozfiles.com/files/1900478/catitems/DSC_0161-aef745643063d580c8f48ab7949da871.JPG?4142640",
+          "url": "/images/toy-products/6012ad0da48635f5f140.jpg",
+          "sha256": "6012ad0da48635f5f14029a387e138b09fde0c954224ec99132a16b301656b63"
+        },
+        {
+          "source_url": "https://site-1900478.mozfiles.com/files/1900478/catitems/DSC_0086-fa3929e5d09e18188f016b1ce152a796.JPG?4144606",
+          "url": "/images/toy-products/39375c1912451a49ae3e.jpg",
+          "sha256": "39375c1912451a49ae3ef814ee2cb9a8d28db4d642a7c4b06933d3afd5b3e99f"
+        },
+        {
+          "source_url": "https://site-1900478.mozfiles.com/files/1900478/catitems/DSC_0089-269e2abd0689d5e2ec3e90ae563d122a.JPG?4144605",
+          "url": "/images/toy-products/35a8981c872effa51704.jpg",
+          "sha256": "35a8981c872effa51704a0caad0614538072e622e5f95daacf6f2b4b9e794792"
+        },
+        {
+          "source_url": "https://site-1900478.mozfiles.com/files/1900478/catitems/DSC_0162-36a216ddc67756d1ecf8cb85254987c4.JPG?4142641",
+          "url": "/images/toy-products/3f4e24d4667e11c353d8.jpg",
+          "sha256": "3f4e24d4667e11c353d81d14b85351b4e2dbddd7e8fa25b41e524fd34e4c0fcf"
+        },
+        {
+          "source_url": "https://site-1900478.mozfiles.com/files/1900478/catitems/DSC_0164-bc0ab9d96205ead0cabc0ec7f9212e52.JPG?4142642",
+          "url": "/images/toy-products/f1b70e628eb1a80157f2.jpg",
+          "sha256": "f1b70e628eb1a80157f2cb174759116646f47009ed3cb178b201b1e1fe6d6799"
+        },
+        {
+          "source_url": "https://site-1900478.mozfiles.com/files/1900478/catitems/DSC_0088-206aeef070d84422d72fde7be67a5b78.JPG?4144608",
+          "url": "/images/toy-products/195ec9e2598e331e46f0.jpg",
+          "sha256": "195ec9e2598e331e46f0f4ebd59040fbacde552bda8979cd1662cbba1b6bff7b"
+        },
+        {
+          "source_url": "https://site-1900478.mozfiles.com/files/1900478/catitems/DSC_0093-b1c995376673e8893f6522316cafa6cd.JPG?4144610",
+          "url": "/images/toy-products/6021690d280b0a1a58b8.jpg",
+          "sha256": "6021690d280b0a1a58b83704e47dc68f7de589eb05534ac9ff4048e19d299db9"
+        }
+      ]
+    },
+    {
+      "category": "lacis--suns",
+      "external_id": "2942610",
+      "old_url": "https://www.lalu.lv/veikals/item/rotallietas/lacis--suns/lacis-bruns-rotallieta/",
+      "api": {
+        "id": "2942610",
+        "name": "LaLu tamborēts rotaļu lācis \"Pekainis\".  Lācis ar apkaklīti. ",
+        "sku": "LĀC 2",
+        "brand": "LaLu",
+        "category": "Rotaļlietas  /Lāči / Suņi",
+        "price": 25,
+        "price_undiscounted": 25,
+        "currency": "EUR",
+        "weight": 0,
+        "stock": 2,
+        "variants": [
+          {
+            "id": "5876695",
+            "options": [
+              {
+                "title": "Bez dāvanu kastītes"
+              }
+            ],
+            "price": 25,
+            "price_undiscounted": 25,
+            "sku": "",
+            "stock": null,
+            "weight": null
+          },
+          {
+            "id": "5876696",
+            "options": [
+              {
+                "title": "Ar dāvanu kastīti"
+              }
+            ],
+            "price": 28,
+            "price_undiscounted": 28,
+            "sku": "",
+            "stock": null,
+            "weight": null
+          }
+        ]
+      },
+      "pictures": {
+        "cdn": "https://site-1900478.mozfiles.com/",
+        "item": [
+          {
+            "id": "5677720",
+            "url": "https://site-1900478.mozfiles.com/files/1900478/catitems/20231102_131655-64b039d543ca3a05c7a28316ee400dde.jpg?5677720",
+            "thumb": "https://site-1900478.mozfiles.com/files/1900478/catitems/thumb/20231102_131655-64b039d543ca3a05c7a28316ee400dde.jpg?5677720",
+            "size_set": {
+              "st": "files/1900478/catitems/thumb/20231102_131655-64b039d543ca3a05c7a28316ee400dde.jpg?5677720",
+              "m": "files/1900478/catitems/20231102_131655-64b039d543ca3a05c7a28316ee400dde.jpg?5677720"
+            }
+          },
+          {
+            "id": "5677721",
+            "url": "https://site-1900478.mozfiles.com/files/1900478/catitems/20231102_131702-3981ec73efc249cfaefceeabbb4cf21a.jpg?5677721",
+            "thumb": "https://site-1900478.mozfiles.com/files/1900478/catitems/thumb/20231102_131702-3981ec73efc249cfaefceeabbb4cf21a.jpg?5677721",
+            "size_set": {
+              "st": "files/1900478/catitems/thumb/20231102_131702-3981ec73efc249cfaefceeabbb4cf21a.jpg?5677721",
+              "m": "files/1900478/catitems/20231102_131702-3981ec73efc249cfaefceeabbb4cf21a.jpg?5677721"
+            }
+          },
+          {
+            "id": "5677722",
+            "url": "https://site-1900478.mozfiles.com/files/1900478/catitems/20231102_131644-d34c847e3edd0b3399acca547cf1ee4e.jpg?5677722",
+            "thumb": "https://site-1900478.mozfiles.com/files/1900478/catitems/thumb/20231102_131644-d34c847e3edd0b3399acca547cf1ee4e.jpg?5677722",
+            "size_set": {
+              "st": "files/1900478/catitems/thumb/20231102_131644-d34c847e3edd0b3399acca547cf1ee4e.jpg?5677722",
+              "m": "files/1900478/catitems/20231102_131644-d34c847e3edd0b3399acca547cf1ee4e.jpg?5677722"
+            }
+          },
+          {
+            "id": "5677723",
+            "url": "https://site-1900478.mozfiles.com/files/1900478/catitems/20231102_131649-cba73d4faa412f3b823496347653179c.jpg?5677723",
+            "thumb": "https://site-1900478.mozfiles.com/files/1900478/catitems/thumb/20231102_131649-cba73d4faa412f3b823496347653179c.jpg?5677723",
+            "size_set": {
+              "st": "files/1900478/catitems/thumb/20231102_131649-cba73d4faa412f3b823496347653179c.jpg?5677723",
+              "m": "files/1900478/catitems/20231102_131649-cba73d4faa412f3b823496347653179c.jpg?5677723"
+            }
+          },
+          {
+            "id": "5677724",
+            "url": "https://site-1900478.mozfiles.com/files/1900478/catitems/20231102_131736-fed480db52ad167e6266823303fb3736.jpg?5677724",
+            "thumb": "https://site-1900478.mozfiles.com/files/1900478/catitems/thumb/20231102_131736-fed480db52ad167e6266823303fb3736.jpg?5677724",
+            "size_set": {
+              "st": "files/1900478/catitems/thumb/20231102_131736-fed480db52ad167e6266823303fb3736.jpg?5677724",
+              "m": "files/1900478/catitems/20231102_131736-fed480db52ad167e6266823303fb3736.jpg?5677724"
+            }
+          }
+        ],
+        "variants": []
+      },
+      "description": "Skaists brūns lācis ar baltu purniņu, kurš iepriecinās gan lielu, gan mazu. Ap kalu aplikta noņemama apkaklīte. Rūpīgs un kvalitatīvs roku darbs.\n\nRotaļlieta, suvenīrs. Garums aptuveni 26 cm, kokvilna, antialerģisks pildījums.\n\nJa izvēlaties pasūtījumu saņemt dāvanu kārbiņā, tad to jūs saņemsiet jau iesaiņotu kā gatavu dāvanu, kastītē ar lodziņu\n\nAtceries. Katrs no darbiem tiek darināts rokām, tādēļ var nedaudz atšķirties no redzamā, gadījumā, ja tas tiek gatavots tieši jums.\n\nDrošība un augsta kvalitāte ir LaLu radīto produktu prioritāte.\n\nKopšana: Liekam veļas maisiņā. Mazgā 30 grādos rokas /vilnas režīmā vai rokām. Pievieno dabīgam materiālam paredzētos veļas mazgāšanas līdzekļus.\n\nEkrānā redzamais krāsu tonis dažreiz, mazliet var atšķirties no reālā izstrādājuma krāsu toņa, pircēja izmantojamo elektronisko ierīču īpatnību dēļ.\n\nwww.lalu.lv\n\nhttps://www.facebook.com/laludarbnica\n\nInstagram - darbnicalalu",
+      "images": [
+        {
+          "source_url": "https://site-1900478.mozfiles.com/files/1900478/catitems/20231102_131655-64b039d543ca3a05c7a28316ee400dde.jpg?5677720",
+          "url": "/images/toy-products/febfda6d331fa80fe742.jpg",
+          "sha256": "febfda6d331fa80fe742b750d06c1e6f8117fe0ffde10819d22697e94e327657"
+        },
+        {
+          "source_url": "https://site-1900478.mozfiles.com/files/1900478/catitems/20231102_131702-3981ec73efc249cfaefceeabbb4cf21a.jpg?5677721",
+          "url": "/images/toy-products/492517ca0eb2137948b4.jpg",
+          "sha256": "492517ca0eb2137948b4e1e4cbc55d0a3028942f08404ff022a383d03a611576"
+        },
+        {
+          "source_url": "https://site-1900478.mozfiles.com/files/1900478/catitems/20231102_131644-d34c847e3edd0b3399acca547cf1ee4e.jpg?5677722",
+          "url": "/images/toy-products/4aff0e1553874b6d9694.jpg",
+          "sha256": "4aff0e1553874b6d96942be8630fa394e9deb465eba858519c316db0b272c37f"
+        },
+        {
+          "source_url": "https://site-1900478.mozfiles.com/files/1900478/catitems/20231102_131649-cba73d4faa412f3b823496347653179c.jpg?5677723",
+          "url": "/images/toy-products/e77b502f0472770e2472.jpg",
+          "sha256": "e77b502f0472770e2472dfb959860b1c5943c3de07311bce7a8af90c562fdfef"
+        },
+        {
+          "source_url": "https://site-1900478.mozfiles.com/files/1900478/catitems/20231102_131736-fed480db52ad167e6266823303fb3736.jpg?5677724",
+          "url": "/images/toy-products/fe566cb97901bebf3c5f.jpg",
+          "sha256": "fe566cb97901bebf3c5fb85892b942225669ff688ac6234c98c8d67ed1a63a25"
+        }
+      ]
+    },
+    {
+      "category": "lacis--suns",
+      "external_id": "3673920",
+      "old_url": "https://www.lalu.lv/veikals/item/rotallietas/lacis--suns/lalu-tamborets-rotalu-lacis-pekainis-lacis-ar-apkakliti-lacis-rotallieta/",
+      "api": {
+        "id": "3673920",
+        "name": "LaLu tamborēts rotaļu lācis \"Zefīriņš\".  Lācis ar apkaklīti. Lācis rotaļlieta. ",
+        "sku": "LĀC 3",
+        "brand": "LaLu",
+        "category": "Rotaļlietas  /Lāči / Suņi",
+        "price": 25,
+        "price_undiscounted": 25,
+        "currency": "EUR",
+        "weight": 0,
+        "stock": 2,
+        "variants": [
+          {
+            "id": "6451628",
+            "options": [
+              {
+                "title": "Bez dāvanu kastītes"
+              }
+            ],
+            "price": 25,
+            "price_undiscounted": 25,
+            "sku": "",
+            "stock": null,
+            "weight": null
+          },
+          {
+            "id": "6451629",
+            "options": [
+              {
+                "title": "Ar dāvanu kastīti"
+              }
+            ],
+            "price": 28,
+            "price_undiscounted": 28,
+            "sku": "",
+            "stock": null,
+            "weight": null
+          }
+        ]
+      },
+      "pictures": {
+        "cdn": "https://site-1900478.mozfiles.com/",
+        "item": [
+          {
+            "id": "5677736",
+            "url": "https://site-1900478.mozfiles.com/files/1900478/catitems/20231102_133050-1ab9ad8b71e59b668619155e2938f0df.jpg?5677736",
+            "thumb": "https://site-1900478.mozfiles.com/files/1900478/catitems/thumb/20231102_133050-1ab9ad8b71e59b668619155e2938f0df.jpg?5677736",
+            "size_set": {
+              "st": "files/1900478/catitems/thumb/20231102_133050-1ab9ad8b71e59b668619155e2938f0df.jpg?5677736",
+              "m": "files/1900478/catitems/20231102_133050-1ab9ad8b71e59b668619155e2938f0df.jpg?5677736"
+            }
+          },
+          {
+            "id": "5677737",
+            "url": "https://site-1900478.mozfiles.com/files/1900478/catitems/20231102_133055-d2659cfcce60ed3bbb6841aa947a1c39.jpg?5677737",
+            "thumb": "https://site-1900478.mozfiles.com/files/1900478/catitems/thumb/20231102_133055-d2659cfcce60ed3bbb6841aa947a1c39.jpg?5677737",
+            "size_set": {
+              "st": "files/1900478/catitems/thumb/20231102_133055-d2659cfcce60ed3bbb6841aa947a1c39.jpg?5677737",
+              "m": "files/1900478/catitems/20231102_133055-d2659cfcce60ed3bbb6841aa947a1c39.jpg?5677737"
+            }
+          },
+          {
+            "id": "5677738",
+            "url": "https://site-1900478.mozfiles.com/files/1900478/catitems/20231102_133101-f3fc541a5efb332d08c5ffb1bfffc803.jpg?5677738",
+            "thumb": "https://site-1900478.mozfiles.com/files/1900478/catitems/thumb/20231102_133101-f3fc541a5efb332d08c5ffb1bfffc803.jpg?5677738",
+            "size_set": {
+              "st": "files/1900478/catitems/thumb/20231102_133101-f3fc541a5efb332d08c5ffb1bfffc803.jpg?5677738",
+              "m": "files/1900478/catitems/20231102_133101-f3fc541a5efb332d08c5ffb1bfffc803.jpg?5677738"
+            }
+          },
+          {
+            "id": "5677739",
+            "url": "https://site-1900478.mozfiles.com/files/1900478/catitems/20231102_133107-a4509d75a2afe2e6a68a8c50d7986e2a.jpg?5677739",
+            "thumb": "https://site-1900478.mozfiles.com/files/1900478/catitems/thumb/20231102_133107-a4509d75a2afe2e6a68a8c50d7986e2a.jpg?5677739",
+            "size_set": {
+              "st": "files/1900478/catitems/thumb/20231102_133107-a4509d75a2afe2e6a68a8c50d7986e2a.jpg?5677739",
+              "m": "files/1900478/catitems/20231102_133107-a4509d75a2afe2e6a68a8c50d7986e2a.jpg?5677739"
+            }
+          },
+          {
+            "id": "5677740",
+            "url": "https://site-1900478.mozfiles.com/files/1900478/catitems/20231102_133047-a299e6d998c442eb00f8182e05a3c9d6.jpg?5677740",
+            "thumb": "https://site-1900478.mozfiles.com/files/1900478/catitems/thumb/20231102_133047-a299e6d998c442eb00f8182e05a3c9d6.jpg?5677740",
+            "size_set": {
+              "st": "files/1900478/catitems/thumb/20231102_133047-a299e6d998c442eb00f8182e05a3c9d6.jpg?5677740",
+              "m": "files/1900478/catitems/20231102_133047-a299e6d998c442eb00f8182e05a3c9d6.jpg?5677740"
+            }
+          },
+          {
+            "id": "5677741",
+            "url": "https://site-1900478.mozfiles.com/files/1900478/catitems/20231102_133128-d7fe5e809fde5945f50795c4f690d740.jpg?5677741",
+            "thumb": "https://site-1900478.mozfiles.com/files/1900478/catitems/thumb/20231102_133128-d7fe5e809fde5945f50795c4f690d740.jpg?5677741",
+            "size_set": {
+              "st": "files/1900478/catitems/thumb/20231102_133128-d7fe5e809fde5945f50795c4f690d740.jpg?5677741",
+              "m": "files/1900478/catitems/20231102_133128-d7fe5e809fde5945f50795c4f690d740.jpg?5677741"
+            }
+          }
+        ],
+        "variants": []
+      },
+      "description": "Skaists maigas krāsas lācis ar baltu purniņu, kurš iepriecinās gan lielu, gan mazu. Ap kalu aplikta noņemama apkaklīte. Rūpīgs un kvalitatīvs roku darbs.\n\nRotaļlieta, suvenīrs. Garums aptuveni 26 cm, kokvilna, antialerģisks pildījums.\n\nJa izvēlaties pasūtījumu saņemt dāvanu kārbiņā, tad to jūs saņemsiet jau iesaiņotu kā gatavu dāvanu, kastītē ar lodziņu\n\nAtceries. Katrs no darbiem tiek darināts rokām, tādēļ var nedaudz atšķirties no redzamā, gadījumā, ja tas tiek gatavots tieši jums.\n\nDrošība un augsta kvalitāte ir LaLu radīto produktu prioritāte.\n\nKopšana: Liekam veļas maisiņā. Mazgā 30 grādos rokas /vilnas režīmā vai rokām. Pievieno dabīgam materiālam paredzētos veļas mazgāšanas līdzekļus.\n\nEkrānā redzamais krāsu tonis dažreiz, mazliet var atšķirties no reālā izstrādājuma krāsu toņa, pircēja izmantojamo elektronisko ierīču īpatnību dēļ.\n\nwww.lalu.lv\n\nhttps://www.facebook.com/laludarbnica\n\nInstagram - darbnicalalu",
+      "images": [
+        {
+          "source_url": "https://site-1900478.mozfiles.com/files/1900478/catitems/20231102_133050-1ab9ad8b71e59b668619155e2938f0df.jpg?5677736",
+          "url": "/images/toy-products/617ebeaace0d13d2f76b.jpg",
+          "sha256": "617ebeaace0d13d2f76b940bec95ff82218d5bd0ad69cc4b15e9139848ec27d3"
+        },
+        {
+          "source_url": "https://site-1900478.mozfiles.com/files/1900478/catitems/20231102_133055-d2659cfcce60ed3bbb6841aa947a1c39.jpg?5677737",
+          "url": "/images/toy-products/9b809a0a59da0294080c.jpg",
+          "sha256": "9b809a0a59da0294080cf5a83ff266a977f8a6f58096db742a4b70722f70d3d0"
+        },
+        {
+          "source_url": "https://site-1900478.mozfiles.com/files/1900478/catitems/20231102_133101-f3fc541a5efb332d08c5ffb1bfffc803.jpg?5677738",
+          "url": "/images/toy-products/c1a056149508f8c5f3b2.jpg",
+          "sha256": "c1a056149508f8c5f3b2641f684a40097d680461d9b0b9f5c3beedd28d143d8b"
+        },
+        {
+          "source_url": "https://site-1900478.mozfiles.com/files/1900478/catitems/20231102_133107-a4509d75a2afe2e6a68a8c50d7986e2a.jpg?5677739",
+          "url": "/images/toy-products/dfb537b1dc2c27ff4b2f.jpg",
+          "sha256": "dfb537b1dc2c27ff4b2fc38ca56f952f978552beac80316dc96e80b7ecb4c62b"
+        },
+        {
+          "source_url": "https://site-1900478.mozfiles.com/files/1900478/catitems/20231102_133047-a299e6d998c442eb00f8182e05a3c9d6.jpg?5677740",
+          "url": "/images/toy-products/df2c948c179900398635.jpg",
+          "sha256": "df2c948c179900398635556bdbae274b32885c2f8ab0064892a6afa9a1ed4ae3"
+        },
+        {
+          "source_url": "https://site-1900478.mozfiles.com/files/1900478/catitems/20231102_133128-d7fe5e809fde5945f50795c4f690d740.jpg?5677741",
+          "url": "/images/toy-products/7f824ff3de8984985666.jpg",
+          "sha256": "7f824ff3de8984985666bff0156581c58dc246b7dbf9bde2335d8f054d605eaa"
+        }
+      ]
+    },
+    {
+      "category": "kaki",
+      "external_id": "3682398",
+      "old_url": "https://www.lalu.lv/veikals/item/rotallietas/kaki/lalu-kakis-minka-pinka-ar-pelekas-krasas-parejam-miksta-rotallieta-labakais/",
+      "api": {
+        "id": "3682398",
+        "name": "LaLu kaķis \"Minka, Pinka\" ar pelēkas krāsas pārejām. Mīkstā rotaļlieta, labākais draugs, mīļmanta, suvenīrs .......",
+        "sku": "A KAĶ 2",
+        "brand": "LaLu",
+        "category": "Rotaļlietas  /Kaķi",
+        "price": 25,
+        "price_undiscounted": 25,
+        "currency": "EUR",
+        "weight": 0,
+        "stock": 1,
+        "variants": [
+          {
+            "id": "6466347",
+            "options": [
+              {
+                "title": "Bez dāvanu kastītes"
+              }
+            ],
+            "price": 25,
+            "price_undiscounted": 25,
+            "sku": "",
+            "stock": null,
+            "weight": null
+          },
+          {
+            "id": "6466348",
+            "options": [
+              {
+                "title": "Ar dāvanu kastīti"
+              }
+            ],
+            "price": 28,
+            "price_undiscounted": 28,
+            "sku": "",
+            "stock": null,
+            "weight": null
+          }
+        ]
+      },
+      "pictures": {
+        "cdn": "https://site-1900478.mozfiles.com/",
+        "item": [
+          {
+            "id": "5695668",
+            "url": "https://site-1900478.mozfiles.com/files/1900478/catitems/20231102_134449-fac84c1db1891c8bcae267326955da1f.jpg?5695668",
+            "thumb": "https://site-1900478.mozfiles.com/files/1900478/catitems/thumb/20231102_134449-fac84c1db1891c8bcae267326955da1f.jpg?5695668",
+            "size_set": {
+              "st": "files/1900478/catitems/thumb/20231102_134449-fac84c1db1891c8bcae267326955da1f.jpg?5695668",
+              "m": "files/1900478/catitems/20231102_134449-fac84c1db1891c8bcae267326955da1f.jpg?5695668"
+            }
+          },
+          {
+            "id": "5695669",
+            "url": "https://site-1900478.mozfiles.com/files/1900478/catitems/20231102_134453-b5c54f14e47f214603f487edf1e77ada.jpg?5695669",
+            "thumb": "https://site-1900478.mozfiles.com/files/1900478/catitems/thumb/20231102_134453-b5c54f14e47f214603f487edf1e77ada.jpg?5695669",
+            "size_set": {
+              "st": "files/1900478/catitems/thumb/20231102_134453-b5c54f14e47f214603f487edf1e77ada.jpg?5695669",
+              "m": "files/1900478/catitems/20231102_134453-b5c54f14e47f214603f487edf1e77ada.jpg?5695669"
+            }
+          },
+          {
+            "id": "5695670",
+            "url": "https://site-1900478.mozfiles.com/files/1900478/catitems/20231102_134455-2a9d4b0a4cadc36c64b76c07c6a0c1d8.jpg?5695670",
+            "thumb": "https://site-1900478.mozfiles.com/files/1900478/catitems/thumb/20231102_134455-2a9d4b0a4cadc36c64b76c07c6a0c1d8.jpg?5695670",
+            "size_set": {
+              "st": "files/1900478/catitems/thumb/20231102_134455-2a9d4b0a4cadc36c64b76c07c6a0c1d8.jpg?5695670",
+              "m": "files/1900478/catitems/20231102_134455-2a9d4b0a4cadc36c64b76c07c6a0c1d8.jpg?5695670"
+            }
+          },
+          {
+            "id": "5695671",
+            "url": "https://site-1900478.mozfiles.com/files/1900478/catitems/20231102_134501-8efd9722b6c8b7a4c4d13499f16ee794.jpg?5695671",
+            "thumb": "https://site-1900478.mozfiles.com/files/1900478/catitems/thumb/20231102_134501-8efd9722b6c8b7a4c4d13499f16ee794.jpg?5695671",
+            "size_set": {
+              "st": "files/1900478/catitems/thumb/20231102_134501-8efd9722b6c8b7a4c4d13499f16ee794.jpg?5695671",
+              "m": "files/1900478/catitems/20231102_134501-8efd9722b6c8b7a4c4d13499f16ee794.jpg?5695671"
+            }
+          },
+          {
+            "id": "5695672",
+            "url": "https://site-1900478.mozfiles.com/files/1900478/catitems/20231102_134506-3ccd66997309e672f66a604ea6edea45.jpg?5695672",
+            "thumb": "https://site-1900478.mozfiles.com/files/1900478/catitems/thumb/20231102_134506-3ccd66997309e672f66a604ea6edea45.jpg?5695672",
+            "size_set": {
+              "st": "files/1900478/catitems/thumb/20231102_134506-3ccd66997309e672f66a604ea6edea45.jpg?5695672",
+              "m": "files/1900478/catitems/20231102_134506-3ccd66997309e672f66a604ea6edea45.jpg?5695672"
+            }
+          },
+          {
+            "id": "5695673",
+            "url": "https://site-1900478.mozfiles.com/files/1900478/catitems/20231102_134509-45a4fc1ffa01c057deb57eee37cf4656.jpg?5695673",
+            "thumb": "https://site-1900478.mozfiles.com/files/1900478/catitems/thumb/20231102_134509-45a4fc1ffa01c057deb57eee37cf4656.jpg?5695673",
+            "size_set": {
+              "st": "files/1900478/catitems/thumb/20231102_134509-45a4fc1ffa01c057deb57eee37cf4656.jpg?5695673",
+              "m": "files/1900478/catitems/20231102_134509-45a4fc1ffa01c057deb57eee37cf4656.jpg?5695673"
+            }
+          },
+          {
+            "id": "5695674",
+            "url": "https://site-1900478.mozfiles.com/files/1900478/catitems/20231102_134538-33c83541ee1ac713af157c4d907c8d23.jpg?5695674",
+            "thumb": "https://site-1900478.mozfiles.com/files/1900478/catitems/thumb/20231102_134538-33c83541ee1ac713af157c4d907c8d23.jpg?5695674",
+            "size_set": {
+              "st": "files/1900478/catitems/thumb/20231102_134538-33c83541ee1ac713af157c4d907c8d23.jpg?5695674",
+              "m": "files/1900478/catitems/20231102_134538-33c83541ee1ac713af157c4d907c8d23.jpg?5695674"
+            }
+          },
+          {
+            "id": "5695675",
+            "url": "https://site-1900478.mozfiles.com/files/1900478/catitems/20231102_134539-ba5e8d7c2016d106817c666fede3d29d.jpg?5695675",
+            "thumb": "https://site-1900478.mozfiles.com/files/1900478/catitems/thumb/20231102_134539-ba5e8d7c2016d106817c666fede3d29d.jpg?5695675",
+            "size_set": {
+              "st": "files/1900478/catitems/thumb/20231102_134539-ba5e8d7c2016d106817c666fede3d29d.jpg?5695675",
+              "m": "files/1900478/catitems/20231102_134539-ba5e8d7c2016d106817c666fede3d29d.jpg?5695675"
+            }
+          }
+        ],
+        "variants": []
+      },
+      "description": "Raibs kaķis ar baltu purniņu. Mīkstā rotaļlieta iepriecinās gan lielu, gan mazu izraisot patīkamu smaidu. Rūpīgs un kvalitatīvs roku darbs.\n\nRotaļlieta, suvenīrs, dizaina priekšmets. Garums aptuveni 29 cm, kokvilna, nepūkojas, antialerģisks pildījums.\n\nKopšana: Liekam veļas maisiņā. Mazgā 30 grādos rokas /vilnas režīmā. Pievieno dabīgam materiālam paredzētos veļas mazgāšanas līdzekļus vai rokām.\n\nJa izvēlaties pasūtījumu saņemt dāvanu kārbiņā, tad to jūs saņemsiet jau iesaiņotu kā gatavu dāvanu, kastītē ar lodziņu.\n\nAtceries. Katrs no darbiem tiek darināts rokām, tādēļ var nedaudz atšķirties no redzamā, gadījumā, ja tas tiek gatavots tieši jums.\n\nDrošība un augsta kvalitāte ir LaLu radīto produktu prioritāte.\n\nJa tevi interesē citas krāsas un to salikumi, droši dod ziņu. Pagatavošu tieši jums vēlamajās krāsās.\n\nEkrānā redzamais krāsu tonis dažreiz, mazliet var atšķirties no reālā izstrādājuma krāsu toņa, pircēja izmantojamo elektronisko ierīču īpatnību dēļ.\n\nwww.lalu.lv\n\nhttps://www.facebook.com/laludarbnica\n\nInstagram - darbnicalalu",
+      "images": [
+        {
+          "source_url": "https://site-1900478.mozfiles.com/files/1900478/catitems/20231102_134449-fac84c1db1891c8bcae267326955da1f.jpg?5695668",
+          "url": "/images/toy-products/fcb9b38aa623185649ad.jpg",
+          "sha256": "fcb9b38aa623185649ad193e37cc2f643df22aad9c7408e548cc248d8c9798c2"
+        },
+        {
+          "source_url": "https://site-1900478.mozfiles.com/files/1900478/catitems/20231102_134453-b5c54f14e47f214603f487edf1e77ada.jpg?5695669",
+          "url": "/images/toy-products/d13b4492c429e626ec0e.jpg",
+          "sha256": "d13b4492c429e626ec0e65610b8be12320fdd06cea814d461a24b72826f72847"
+        },
+        {
+          "source_url": "https://site-1900478.mozfiles.com/files/1900478/catitems/20231102_134455-2a9d4b0a4cadc36c64b76c07c6a0c1d8.jpg?5695670",
+          "url": "/images/toy-products/c9d804b1f7049f51f059.jpg",
+          "sha256": "c9d804b1f7049f51f059f2195a4294cd0ff4654300ca7df3bf136a993d15b546"
+        },
+        {
+          "source_url": "https://site-1900478.mozfiles.com/files/1900478/catitems/20231102_134501-8efd9722b6c8b7a4c4d13499f16ee794.jpg?5695671",
+          "url": "/images/toy-products/a857db5756197346a607.jpg",
+          "sha256": "a857db5756197346a607b753ec994e9009719ce564752b0f1a66560a44cad742"
+        },
+        {
+          "source_url": "https://site-1900478.mozfiles.com/files/1900478/catitems/20231102_134506-3ccd66997309e672f66a604ea6edea45.jpg?5695672",
+          "url": "/images/toy-products/0554a10f2e28b9985c6d.jpg",
+          "sha256": "0554a10f2e28b9985c6dc97c3be48fe231dddcb43ab2428a752f8365b2f440b1"
+        },
+        {
+          "source_url": "https://site-1900478.mozfiles.com/files/1900478/catitems/20231102_134509-45a4fc1ffa01c057deb57eee37cf4656.jpg?5695673",
+          "url": "/images/toy-products/81cd0910afaf6a17e803.jpg",
+          "sha256": "81cd0910afaf6a17e803be68c3332c544cd258a3bf0c7c1cbff0a85b808b8e57"
+        },
+        {
+          "source_url": "https://site-1900478.mozfiles.com/files/1900478/catitems/20231102_134538-33c83541ee1ac713af157c4d907c8d23.jpg?5695674",
+          "url": "/images/toy-products/fdcdacf1b35497ab044f.jpg",
+          "sha256": "fdcdacf1b35497ab044f6a292bca319c3852ad593b39ef0f21f9bb7d276a22e7"
+        },
+        {
+          "source_url": "https://site-1900478.mozfiles.com/files/1900478/catitems/20231102_134539-ba5e8d7c2016d106817c666fede3d29d.jpg?5695675",
+          "url": "/images/toy-products/aa73cfc3670f9da50128.jpg",
+          "sha256": "aa73cfc3670f9da501285aa2bf3f49866ac8761ff05a9a3be7481526bd47a0cd"
+        }
+      ]
+    }
+  ]
+}

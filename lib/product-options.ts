@@ -26,6 +26,31 @@ function familyFor(product: ShopProduct): Family | null {
       packs: option[2] === "komplekts",
     };
   }
+  if (/^lalu-tamboretais-zakitis-ar-nonemamu-apkakliti-[1-4](?:-davanu-kastite)?$/.test(slug)) {
+    return { slug: "lalu-tamboretais-zakitis-ar-nonemamu-apkakliti", name: "LaLu tamborētais zaķītis ar noņemamu apkaklīti", color: true };
+  }
+  const packagingBase = slug.replace(/-davanu-kastite$/, "");
+  if ([
+    "skaista-roku-radita-tamboreta-zaku-meitenite-kleitina",
+    "tamboreta-varde-kleitina-varzu-meitenite",
+    "tamboreta-varde-puika-varzu-puisitis",
+    "tamborets-rotalu-lacis-pekainis",
+    "tamborets-rotalu-lacis-maigas-krasas",
+    "raibs-tamborets-kakis-ar-baltu-purninu-un-asti",
+    "sunitis-poga-apskavienu-sunitis",
+    "sunitis-piko-piedzivojumu-mekletajs",
+    "sunitis-ciepa-jautribas-kamolins",
+    "begimots-rotallieta-es-esmu-hipins-piko",
+    "es-esmu-roza-zilonitis-piko",
+    "es-esmu-zils-zilonitis-kipars",
+    "es-esmu-peleks-zilonitis-cucins",
+  ].includes(packagingBase)) {
+    return { slug: packagingBase, name: product.name.replace(/ dāvanu kastītē$/, "") };
+  }
+  if (product.old_url?.includes("/grabuli/")) {
+    const parts = /^grauzamrinkis-un-grabulitis-(pelite|kakis)-/.test(packagingBase);
+    return { slug: packagingBase, name: parts ? product.name.split(" — ")[0] : product.name.replace(/ dāvanu kastītē$/, ""), packs: parts };
+  }
   if (/^grabulis-pelite-(sarkanas|pelekas)-nr-\d/.test(slug)) return { slug: "grabulis-pelite", name: "Grabulītis “Pelīte”", color: true };
   if (/^grabulis-gliemezitis-nr-\d+$/.test(slug)) return { slug: "grabulis-gliemezitis", name: "Grabulītis “Gliemezītis”", color: true };
   if (/^davanu-komplekts-kengurs(?:-davanu-kastite)?$/.test(slug)) return { slug: "davanu-komplekts-kengurs", name: "Dāvanu komplekts jaundzimušajam “Ķengurs”" };
@@ -46,7 +71,9 @@ export function groupShopProducts(products: ShopProduct[]): ShopProduct[] {
   for (const product of products) {
     const family = familyFor(product);
     const titleKey = `${product.name}|${product.price_cents}|${product.currency}`;
-    const key = family?.slug ?? (titleCounts.get(titleKey)! > 1 ? `same:${titleKey}` : product.slug);
+    // These catalogs reuse titles for distinct photographed products.
+    const keepSeparate = product.categorySlugs.some(slug => slug === "grauzamrinki" || slug === "komplekti");
+    const key = family?.slug ?? (!keepSeparate && titleCounts.get(titleKey)! > 1 ? `same:${titleKey}` : product.slug);
     const group = groups.get(key);
     if (group) group.products.push(product);
     else groups.set(key, { family, products: [product] });
@@ -61,7 +88,7 @@ export function groupShopProducts(products: ShopProduct[]): ShopProduct[] {
       if (family?.slug === "grauzamrinkis-un-grabulitis-pelite" && member.slug.endsWith("-berniem")) continue;
       const color = family?.color ? member.name.split(" — ")[1]?.replace(/ dāvanu kastītē$/, "").replace(/, Nr\. \d+.*$/, "").trim() ?? null : null;
       const giftBox = member.slug.endsWith("-davanu-kastite");
-      const pack = family?.packs ? member.name.split(" — ")[1] ?? null : null;
+      const pack = family?.packs ? member.name.split(" — ")[1]?.replace(/ dāvanu kastītē$/, "") ?? null : null;
       const key = `${color}|${giftBox}|${pack}`;
       if (seen.has(key)) continue;
       seen.add(key);

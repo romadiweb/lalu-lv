@@ -61,6 +61,26 @@ export const storeCategories: StoreCategory[] = [
           alt: "Tamborēts lācis, zaķis un koka grabulis",
         },
       },
+      {
+        name: "Graužamriņķi",
+        href: "/veikals/category/grauzamrinki/",
+        tone: "cream",
+        description: "Koka un kokvilnas graužamriņķi mazajiem.",
+        image: {
+          src: "/images/category-icons/rotallietas-warm.png",
+          alt: "Tamborētas rotaļlietas un koka grabulis",
+        },
+      },
+      {
+        name: "Komplekti",
+        href: "/veikals/category/komplekti/",
+        tone: "lavender",
+        description: "Grabuļu un graužamriņķu komplekti mazuļiem.",
+        image: {
+          src: "/images/category-icons/rotallietas-warm.png",
+          alt: "Rotaļlietu komplekti mazuļiem",
+        },
+      },
     ],
   },
   {

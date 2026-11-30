@@ -393,3 +393,21 @@
 .optionField select:focus-visible { outline: 2px solid var(--primary-active); outline-offset: 3px; }
 .giftBoxOption { display: flex; min-height: 44px; gap: 12px; align-items: center; color: var(--ink); font-size: 14px; cursor: pointer; }
 .giftBoxOption input { width: 20px; height: 20px; accent-color: var(--primary); }
+
+.colorChoices { display: grid; gap: 10px; }
+.colorPalette { display: flex; flex-wrap: wrap; gap: 4px; max-width: 420px; }
+.colorSwatch {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  padding: 5px;
+  border: 2px solid transparent;
+  border-radius: 50%;
+  background: transparent;
+  cursor: pointer;
+}
+.colorSwatch span { display: block; width: 28px; height: 28px; border: 1px solid var(--hairline); border-radius: 50%; }
+.colorSwatch[aria-pressed="true"] { border-color: var(--ink); }
+.colorSwatch:hover { background: var(--surface-soft); }
+.colorSwatch:focus-visible { outline: 2px solid var(--primary-active); outline-offset: 2px; }
