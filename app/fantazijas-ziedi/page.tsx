@@ -94,7 +94,7 @@ export default async function FantasyFlowersPage() {
 
       <section className={styles.workshopSection} aria-labelledby="flower-workshops-title">
         <h2 id="flower-workshops-title">Lielizmēra ziedu meistarklases</h2>
-        <p>Radi cilvēka auguma ziedu un apgūsti ziedlapu veidošanu soli pa solim. Ziedi ir izturīgi, kopjami un formējami.</p>
+        <p>Radi cilvēka auguma ziedu un apgūsti ziedu veidošanu soli pa solim. Ziedi ir izturīgi, kopjami un formējami.</p>
         <WorkshopCarousel workshops={flowerWorkshops} offers={flowerWorkshopOffers} />
       </section>
 
@@ -120,7 +120,7 @@ export default async function FantasyFlowersPage() {
 
               <Link
                 className={styles.tileButton}
-                href="/social/facebook/"
+                href="https://www.facebook.com/search/top/?q=fant%C4%81zjas%20%20ziedi&locale=lv_LV"
                 aria-label="Atvērt Fantāzijas ziedi Facebook"
               >
                 <span>Facebook</span>

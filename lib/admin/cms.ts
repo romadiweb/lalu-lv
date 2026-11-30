@@ -147,7 +147,7 @@ export function emptyRecord(resource: AdminResource) {
       }
 
       if (field.name === "is_active") {
-        return [field.name, "true"];
+        return [field.name, resource.section === "pazinojumi" ? "false" : "true"];
       }
 
       if (field.name === "is_washable" || field.name === "is_top_product" || field.name === "is_limited_stock") {

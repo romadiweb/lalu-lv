@@ -30,7 +30,7 @@ function ArrowIcon() {
 const excursionCards = [
   {
     title: "Darbnīcas apmeklējums",
-    kicker: "Bezmaksas",
+    kicker: "IEDVESMOJIES",
     price: "Iepirkšanās un apskate",
     description:
       "Radošajā darbnīcā LaLu apskatāmi un iegādājami amatnieces darinātie darbi ar īpašu, neatkārtojamu rokrakstu un oriģinalitāti.",
@@ -49,7 +49,6 @@ const excursionCards = [
       "Atklāj neparasto, izmēģini ko jaunu un iepazīsti senlietu kolekciju gandrīz 100 gadus vecā mājā. Saimnieces stāsti par lietām, cilvēkiem un notikumiem savijas ar darbošanos un kopā būšanas prieku.",
     details: [
       "Pagalma piedzīvojumi — programma un cena pēc vienošanās; aktivitātes pielāgojam vecumam un interesēm",
-      "Vectēva stāsts — pieaugušajiem 4 €, bērniem 3 €",
       "Seni sadzīves priekšmeti, darba rīki un rokdarbi no pirmskara gadiem līdz padomju laikam",
       "Radošums, pārsteigumi un atmiņas, ko paņemt līdzi",
     ],
@@ -78,9 +77,9 @@ const excursionCards = [
     description:
       "Ja Tevi saista māksla, jauna apgūšana un radīšana, šis piedāvājums ir domāts tieši Tev.",
     details: [
-      "Izvēlies sev tīkamāko nodarbību",
-      "Cenā ietilpst visi nepieciešamie materiāli 1 personai",
-      "Lauku ķēķa pieredzi var pievienot pēc sarunas",
+      "Izvēlies sev tīkamāko darbošanos",
+      "Cenā ietilpst visi nepieciešamie materiāli vienai personai",
+      "Izvēlies savu īpašo Lauku ķēķa pieredzi",
     ],
     icon: "/images/custom-icons/Cozy Crochet Craft Still Life.png",
   },
@@ -229,6 +228,20 @@ export default function EkskursijasPage() {
               </div>
             </article>
           ))}
+        </div>
+      </section>
+
+      <section className={styles.offerSection} aria-labelledby="excursion-prices">
+        <div className={`${styles.sectionIntro} ${styles.excursionPrices}`}>
+          <h2 id="excursion-prices">Ekskursiju cenrādis</h2>
+          <table className={styles.excursionPriceTable} aria-labelledby="excursion-prices">
+            <tbody>
+              <tr><th scope="row">Iepirkšanās darbnīcā</th><td>Bez maksas</td></tr>
+              <tr><th scope="row">Vectēva stāsts pieaugušajiem</th><td>4 €</td></tr>
+              <tr><th scope="row">Vectēva stāsts bērniem</th><td>3 €</td></tr>
+            </tbody>
+          </table>
+          <p>Darbnīcas apmeklējumu un pasākumu laikā var notikt fotografēšana un filmēšana. Ja nevēlaties būt kadrā, lūdzu, informējiet saimnieci.</p>
         </div>
       </section>
 

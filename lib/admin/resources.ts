@@ -1,7 +1,7 @@
 export type AdminField = {
   name: string;
   label: string;
-  type: "text" | "textarea" | "array" | "richtext" | "number" | "date" | "select" | "money" | "multiselect";
+  type: "text" | "textarea" | "array" | "richtext" | "number" | "date" | "select" | "money" | "multiselect" | "checkbox";
   options?: Array<{ label: string; value: string }>;
   optionsFrom?: {
     table: "blog_categories" | "shop_categories" | "shop_colors";
@@ -33,6 +33,32 @@ const statusOptions = [
 ];
 
 export const adminResources: AdminResource[] = [
+  {
+    section: "piegades-cenas",
+    icon: "store",
+    label: "Piegādes cenas",
+    description: "Maini cenas, kas redzamas lapā Piegāde.",
+    table: "delivery_rates",
+    orderBy: "sort_order asc",
+    listColumns: ["title", "price_cents"],
+    fields: [
+      { name: "price_cents", label: "Cena (EUR)", type: "money", required: true },
+    ],
+  },
+  {
+    section: "pazinojumi",
+    icon: "cards",
+    label: "Vietnes paziņojumi",
+    description: "Ieslēdz vai izslēdz paziņojumus vietnes augšdaļā.",
+    table: "site_notices",
+    orderBy: "sort_order asc, title asc",
+    listColumns: ["title", "is_active"],
+    fields: [
+      { name: "title", label: "Paziņojuma teksts", type: "text", required: true },
+      { name: "is_active", label: "Aktīvs", type: "checkbox" },
+      { name: "sort_order", label: "Secība", type: "number" },
+    ],
+  },
   {
     section: "atsauksmes",
     icon: "review",

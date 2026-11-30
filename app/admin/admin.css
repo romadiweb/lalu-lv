@@ -1387,6 +1387,7 @@
 .admin-color-options { display: flex; flex-wrap: wrap; gap: 10px 20px; margin: 0; padding: 16px; border: 1px solid var(--hairline); border-radius: var(--radius-md); }
 .admin-color-options label { display: inline-flex; align-items: center; gap: 8px; min-height: 32px; cursor: pointer; }
 .admin-color-options input[type="checkbox"] { width: 18px; height: 18px; min-height: 0; margin: 0; accent-color: var(--primary-active); }
+.admin-field > input[type="checkbox"] { width: 20px; height: 20px; min-height: 0; margin: 0; accent-color: var(--primary-active); }
 
 .admin-image-row > .admin-image-editor { grid-column: 1 / -1; }
 .admin-image-editor { display: grid; grid-template-columns: minmax(0, 1fr) 144px; gap: 20px; align-items: center; }

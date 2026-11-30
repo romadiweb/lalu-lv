@@ -201,6 +201,12 @@ export async function saveRecordAction(formData: FormData) {
 
   let savedRecordId = id;
   const isCreating = id === "new";
+  if (section === "piegades-cenas") {
+    const [price] = values;
+    if (isCreating || typeof price !== "number" || !Number.isInteger(price) || price < 0 || price > 2147483647) {
+      throw new Error("Norādi derīgu piegādes cenu.");
+    }
+  }
 
   if (isCreating) {
     const placeholders = columns.map((_, index) => `$${index + 1}`).join(", ");
@@ -233,9 +239,10 @@ export async function saveRecordAction(formData: FormData) {
     `, [savedRecordId, colorIds]);
   }
 
-  revalidatePath("/");
+  revalidatePath("/", section === "pazinojumi" ? "layout" : "page");
   revalidatePath("/aktualitates/");
   revalidatePath("/meistarklases/");
+  revalidatePath("/piegade");
   revalidatePath("/veikals", "layout");
   redirect(`/admin/${section}/?saved=${isCreating ? "created" : "updated"}`);
 }
@@ -244,6 +251,7 @@ export async function deleteRecordAction(formData: FormData) {
   await requireAdmin();
 
   const section = String(formData.get("_section") ?? "");
+  if (section === "piegades-cenas") throw new Error("Piegādes veidu nevar dzēst.");
   const id = String(formData.get("_id") ?? "");
   const resource = getAdminResource(section);
 
@@ -252,9 +260,10 @@ export async function deleteRecordAction(formData: FormData) {
   }
 
   await adminQuery(`delete from public.${quoteIdent(resource.table)} where id = $1`, [id]);
-  revalidatePath("/");
+  revalidatePath("/", section === "pazinojumi" ? "layout" : "page");
   revalidatePath("/aktualitates/");
   revalidatePath("/meistarklases/");
+  revalidatePath("/piegade");
   revalidatePath("/veikals", "layout");
   redirect(`/admin/${section}/?deleted=1`);
 }

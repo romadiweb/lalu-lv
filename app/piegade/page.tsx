@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import { SiteFooter } from "@/components/footer/site-footer";
 import { SiteHeader } from "@/components/navigation/site-header";
+import { createClient } from "@/lib/supabase/server";
 import { TermsOverlay } from "./terms-overlay";
 import styles from "./page.module.css";
 
@@ -10,7 +11,15 @@ export const metadata: Metadata = {
   description: "Informācija par LaLu pasūtījumu piegādi.",
 };
 
-export default function PiegadePage() {
+export default async function PiegadePage() {
+  const supabase = await createClient();
+  const { data, error } = await supabase.from("delivery_rates").select("code, price_cents");
+  if (error && error.code !== "PGRST205" && error.code !== "42P01") throw error;
+  const rates = new Map(data?.map(({ code, price_cents }) => [code, price_cents]));
+  const formatRate = (code: string, fallback: number) => {
+    const cents = rates.get(code) ?? fallback;
+    return cents === 0 ? "0 €" : new Intl.NumberFormat("lv-LV", { style: "currency", currency: "EUR" }).format(cents / 100);
+  };
   return (
     <main className={styles.pageShell}>
       <SiteHeader />
@@ -40,7 +49,7 @@ export default function PiegadePage() {
               />
             </div>
             <h2>Omniva Latvija</h2>
-            <strong>3,09 €</strong>
+            <strong>{formatRate("omniva", 309)}</strong>
           </article>
 
           <article className={styles.deliveryCard}>
@@ -54,7 +63,7 @@ export default function PiegadePage() {
               />
             </div>
             <h2>DPD paku bode</h2>
-            <strong>3,25 €</strong>
+            <strong>{formatRate("dpd", 325)}</strong>
           </article>
 
           <article className={styles.deliveryCard}>
@@ -68,7 +77,7 @@ export default function PiegadePage() {
               />
             </div>
             <h2>Latvijas Pasts</h2>
-            <strong>6,00 €</strong>
+            <strong>{formatRate("latvijas-pasts", 600)}</strong>
           </article>
 
           <article className={styles.deliveryCard}>
@@ -79,7 +88,7 @@ export default function PiegadePage() {
               </svg>
             </span>
             <h2>Vēlos saņemt personīgi darbnīcā Aizputē</h2>
-            <strong>0 €</strong>
+            <strong>{formatRate("pickup", 0)}</strong>
           </article>
         </div>
 

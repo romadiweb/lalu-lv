@@ -23,11 +23,12 @@ export default async function AdminLayout({ children }: { children: ReactNode })
               <span className="admin-brand-email">{admin.email}</span>
             </Link>
             <nav className="admin-nav" aria-label="CMS sadaļas">
+              {/* Load the CMS shell and category together so both use the current session. */}
               {adminResources.map((resource) => (
-                <Link href={`/admin/${resource.section}/`} key={resource.section}>
+                <a href={`/admin/${resource.section}/`} key={resource.section}>
                   <ResourceIcon icon={resource.icon} />
                   <span>{resource.label}</span>
-                </Link>
+                </a>
               ))}
             </nav>
             <form action={logoutAction}>
