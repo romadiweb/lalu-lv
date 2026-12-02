@@ -43,7 +43,17 @@ export async function POST(request: Request) {
     return NextResponse.json({ error: "Aizpildi kontaktinformāciju un piegādes datus." }, { status: 400 });
   }
 
-  const supabase = createAdminClient();
+  let supabase: ReturnType<typeof createAdminClient>;
+  let paysera: ReturnType<typeof getPayseraClient>;
+  let baseUrl: string;
+  try {
+    supabase = createAdminClient();
+    paysera = getPayseraClient();
+    baseUrl = getPublicBaseUrl();
+  } catch {
+    return NextResponse.json({ error: "Apmaksa pašlaik nav pieejama. Lūdzu, mēģini vēlāk." }, { status: 503 });
+  }
+  const test = getPayseraTestFlag();
   const { data: rate, error: rateError } = await supabase
     .from("delivery_rates")
     .select("price_cents")
@@ -93,9 +103,6 @@ export async function POST(request: Request) {
     return NextResponse.json({ error: "Pasūtījuma summa ir mainījusies. Pārlādē lapu un pārbaudi cenas." }, { status: 409 });
   }
 
-  const baseUrl = getPublicBaseUrl();
-  const paysera = getPayseraClient();
-
   const { data: order, error: orderError } = await supabase
     .from("shop_orders")
     .insert({
@@ -103,6 +110,7 @@ export async function POST(request: Request) {
       currency,
       status: "pending",
       provider: "paysera",
+      provider_payload: { test: String(test) },
       items: validOrderItems,
       delivery: { code: option.code, name, email, phone, destination, price_cents: shippingCents },
     })
@@ -123,7 +131,8 @@ export async function POST(request: Request) {
     callbackurl: `${baseUrl}/api/paysera/callback`,
     country: "LV",
     lang: "LAV",
-    test: getPayseraTestFlag(),
+    p_email: email,
+    test,
   });
 
   return NextResponse.json({ paymentUrl });

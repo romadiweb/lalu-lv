@@ -114,3 +114,32 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+
+## Paysera Checkout Classic
+
+Project `228494` uses the existing hosted checkout at `/pasutijums/`. Product and delivery prices are checked on the server before an order is saved. The project password belongs only in `.env.local` and Vercel environment variables.
+
+Configure these in Vercel → lalu project → Settings → Environment Variables → Production, then deploy the updated code:
+
+| Variable | Value |
+| --- | --- |
+| `NEXT_PUBLIC_SITE_URL` | `https://www.lalu.lv` |
+| `PAYSERA_PROJECT_ID` | `228494` |
+| `PAYSERA_PROJECT_PASSWORD` | Complete project password from Paysera |
+| `PAYSERA_TEST_PAYMENT` | `true` while testing; `false` after activation and a successful test |
+| `PAYSERA_SANDBOX` | Remove the old variable, or set `false` |
+| `SUPABASE_SECRET_KEY` | Server-only Supabase secret key (legacy `SUPABASE_SERVICE_ROLE_KEY` also supported) |
+
+Keep the existing Supabase URL and publishable key configured. The database URI used by the CMS does not replace `SUPABASE_SECRET_KEY` for checkout. Preview deployments should keep test payments enabled and use their own explicit `SITE_URL` if testing a separate callback deployment.
+
+In Paysera, verify that the project lists `https://www.lalu.lv`, enable **Allow Test Payments**, and check the project activation status. The application supplies these URLs in each signed payment request:
+
+- Callback (GET or form POST): `https://www.lalu.lv/api/paysera/callback`
+- Successful return: `https://www.lalu.lv/apmaksa/veiksmiga?order=<order-id>`
+- Cancelled return: `https://www.lalu.lv/apmaksa/atcelta?order=<order-id>`
+
+Run `pnpm test:paysera`, `pnpm test:shop`, `pnpm lint`, and `pnpm build` before deployment. After deployment, place a test order using your own contact details and confirm that Paysera opens in test mode, the total includes delivery, and the callback saves status `paid` with `provider_payload.test = "1"`. Verify cancellation and repeated callbacks as well. Test orders are identifiable by that flag and must not be fulfilled. After Paysera activates the project, set `PAYSERA_TEST_PAYMENT=false`, remove/set `PAYSERA_SANDBOX=false`, and redeploy. Verify a real payment separately before fulfilling live orders.
+
+Only signed, project-matching callbacks with the stored amount, EUR currency, and the order's original test/live mode are accepted. Only Paysera status `1` marks an order paid; status `2` and `4` require further confirmation. Repeated or delayed notifications preserve completed/cancelled/refunded orders. A database failure returns `503` so Paysera retries. Returning to the success page alone never marks an order paid.
+
+Paysera reference: [Checkout Classic callback processing](https://developers.paysera.com/guides/checkout-classic/getting-started/making-your-first-payment/processing-callback).

@@ -1,78 +1,83 @@
-import { PaymentStatus, type CallbackQuery } from "paysera-webtopay";
+import { PaymentStatus, type CallbackQuery, type ParsedCallback } from "paysera-webtopay";
 import { createAdminClient } from "@/lib/supabase/admin";
 import { getPayseraClient } from "@/lib/paysera";
 
 export const runtime = "nodejs";
 
-function getCallbackQuery(searchParams: URLSearchParams): CallbackQuery | null {
-  const data = searchParams.get("data");
+async function handleCallback(params: URLSearchParams) {
+  const data = params.get("data");
+  if (!data) return new Response("Invalid callback", { status: 400 });
 
-  if (!data) {
-    return null;
+  const query: CallbackQuery = {
+    data,
+    ss1: params.get("ss1") ?? undefined,
+    ss2: params.get("ss2") ?? undefined,
+    ss3: params.get("ss3") ?? undefined,
+  };
+
+  let callback: ParsedCallback;
+  try {
+    callback = await getPayseraClient().validateCallbackWithExpected(query, {
+      projectid: process.env.PAYSERA_PROJECT_ID?.trim(),
+    });
+  } catch {
+    return new Response("Invalid callback", { status: 400 });
   }
 
-  return {
-    data,
-    ss1: searchParams.get("ss1") ?? undefined,
-    ss2: searchParams.get("ss2") ?? undefined,
-    ss3: searchParams.get("ss3") ?? undefined,
-  };
-}
-
-export async function GET(request: Request) {
-  const query = getCallbackQuery(new URL(request.url).searchParams);
-
-  if (!query) {
+  if (!callback.orderid || !callback.requestid ||
+      ![0, 1, 2, 3, 4].includes(callback.status)) {
     return new Response("Invalid callback", { status: 400 });
   }
 
   try {
-    const callback = await getPayseraClient().validateCallback(query);
     const supabase = createAdminClient();
     const { data: order, error } = await supabase
       .from("shop_orders")
-      .select("id, amount_cents, currency")
+      .select("id, amount_cents, currency, status, provider_payload")
       .eq("id", callback.orderid)
-      .single();
+      .eq("provider", "paysera")
+      .maybeSingle();
 
-    if (error || !order) {
+    if (error) throw error;
+    if (!order) return new Response("Invalid callback", { status: 400 });
+
+    // Bind callbacks to the mode selected at order creation. Legacy orders are live.
+    const expectedTest = order.provider_payload?.test ?? "0";
+    if (callback.amount !== String(order.amount_cents) ||
+        callback.currency !== order.currency ||
+        (callback.test ?? "0") !== expectedTest) {
       return new Response("Invalid callback", { status: 400 });
     }
 
-    const expectedAmount = String(order.amount_cents);
-    const expectedCurrency = String(order.currency);
-
-    if (callback.amount !== expectedAmount || callback.currency !== expectedCurrency) {
-      await supabase
-        .from("shop_orders")
-        .update({
-          status: "payment_mismatch",
-          provider_payload: callback,
-          paid_at: null,
-        })
-        .eq("id", order.id);
-
-      return new Response("Invalid callback", { status: 400 });
-    }
-
-    const isPaid =
-      callback.status === PaymentStatus.SUCCESSFUL ||
-      callback.status === PaymentStatus.ACCEPTED ||
-      callback.status === PaymentStatus.EXECUTED_NO_CONFIRMATION;
-
-    await supabase
+    const isPaid = callback.status === PaymentStatus.SUCCESSFUL;
+    const { error: updateError } = await supabase
       .from("shop_orders")
       .update({
-        status: isPaid ? "paid" : "pending",
+        ...(isPaid ? { status: "paid", paid_at: new Date().toISOString() } : {}),
         provider_request_id: callback.requestid,
-        provider_payload: callback,
-        paid_at: isPaid ? new Date().toISOString() : null,
+        provider_payload: { ...callback, test: expectedTest },
       })
-      .eq("id", order.id);
+      .eq("id", order.id)
+      // Atomic guard: retries and delayed callbacks cannot undo a completed payment.
+      .in("status", ["pending", "payment_mismatch"]);
 
+    if (updateError) throw updateError;
     return new Response("OK");
-  } catch (error) {
-    console.error("Paysera callback validation failed", error);
+  } catch {
+    // Paysera must retry temporary storage failures, so do not acknowledge them.
+    console.error("Paysera callback could not be saved.");
+    return new Response("Callback temporarily unavailable", { status: 503 });
+  }
+}
+
+export async function GET(request: Request) {
+  return handleCallback(new URL(request.url).searchParams);
+}
+
+export async function POST(request: Request) {
+  try {
+    return await handleCallback(new URLSearchParams(await request.text()));
+  } catch {
     return new Response("Invalid callback", { status: 400 });
   }
 }
