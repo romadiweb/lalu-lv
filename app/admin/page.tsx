@@ -3,6 +3,7 @@ import { requireAdmin } from "@/lib/admin/auth";
 import { adminQuery } from "@/lib/admin/db";
 import { adminResources, type AdminResource } from "@/lib/admin/resources";
 import { ResourceIcon } from "./resource-icon";
+import { OrdersOverview } from "./pasutijumi/overview";
 
 function quoteIdent(value: string) {
   return `"${value.replaceAll('"', '""')}"`;
@@ -103,6 +104,7 @@ export default async function AdminDashboardPage() {
         </div>
       </section>
 
+      <OrdersOverview />
       <section className="dashboard-section" aria-labelledby="overview-title">
         <div className="dashboard-section-heading">
           <div>

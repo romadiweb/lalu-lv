@@ -110,6 +110,7 @@ export async function POST(request: Request) {
       currency,
       status: "pending",
       provider: "paysera",
+      is_test: test === 1,
       provider_payload: { test: String(test) },
       items: validOrderItems,
       delivery: { code: option.code, name, email, phone, destination, price_cents: shippingCents },

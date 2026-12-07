@@ -143,3 +143,13 @@ Run `pnpm test:paysera`, `pnpm test:shop`, `pnpm lint`, and `pnpm build` before 
 Only signed, project-matching callbacks with the stored amount, EUR currency, and the order's original test/live mode are accepted. Only Paysera status `1` marks an order paid; status `2` and `4` require further confirmation. Repeated or delayed notifications preserve completed/cancelled/refunded orders. A database failure returns `503` so Paysera retries. Returning to the success page alone never marks an order paid.
 
 Paysera reference: [Checkout Classic callback processing](https://developers.paysera.com/guides/checkout-classic/getting-started/making-your-first-payment/processing-callback).
+
+## CMS order management
+
+After signing in, the dashboard shows live-order counts by payment/preparation status, the paid-order total including shipping, and recent orders. **Pasūtījumi** opens `/admin/pasutijumi` with search, payment/fulfilment filters, live/test selection and pagination. Each order has a stable `LALU-` reference, its original product and price snapshot, contact/delivery details, tracking, internal notes, a printable order sheet, and an audit history.
+
+Payment and fulfilment are separate. Paysera alone confirms successful payment. The default fulfilment path is **Jauns → Tiek gatavots → Gatavs → Nosūtīts → Pabeigts**, or **Atcelts**. Pickup skips shipment; parcel shipment requires tracking. Unpaid orders cannot advance into preparation or dispatch. Status changes, notes and tracking changes record the administrator and Riga timestamp; competing updates require a refresh instead of overwriting newer changes. Cancelling an order does not send money back. A completed full refund can be recorded only after the administrator confirms it was performed in Paysera and enters the refund reference.
+
+Test orders are explicitly marked and excluded from live dashboard counts and totals. Customer order data and histories are private: public and ordinary Supabase-authenticated roles have no access; every CMS read and write verifies the existing administrator session. Payment callbacks use an immutable stored test/live flag.
+
+The schema is in `supabase/migrations/20261207063145_cms_order_management.sql`. Run this migration before deploying the order-management code. `pnpm test:orders` checks fulfilment rules; `pnpm test:orders:db` checks real database histories, permissions, service-role inserts, stale edits, full-refund records and filters inside a rolled-back transaction. It requires `SUPABASE_DATABASE_URL` and never commits test orders.

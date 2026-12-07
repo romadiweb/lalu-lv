@@ -33,7 +33,7 @@ async function handleCallback(params: URLSearchParams) {
     const supabase = createAdminClient();
     const { data: order, error } = await supabase
       .from("shop_orders")
-      .select("id, amount_cents, currency, status, provider_payload")
+      .select("id, amount_cents, currency, status, is_test, provider_payload")
       .eq("id", callback.orderid)
       .eq("provider", "paysera")
       .maybeSingle();
@@ -42,7 +42,7 @@ async function handleCallback(params: URLSearchParams) {
     if (!order) return new Response("Invalid callback", { status: 400 });
 
     // Bind callbacks to the mode selected at order creation. Legacy orders are live.
-    const expectedTest = order.provider_payload?.test ?? "0";
+    const expectedTest = typeof order.is_test === "boolean" ? (order.is_test ? "1" : "0") : order.provider_payload?.test ?? "0";
     if (callback.amount !== String(order.amount_cents) ||
         callback.currency !== order.currency ||
         (callback.test ?? "0") !== expectedTest) {

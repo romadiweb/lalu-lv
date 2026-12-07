@@ -20,7 +20,7 @@ function load(path, imports, processEnv = env) {
 const config = load("../lib/paysera.ts", { "server-only": {} });
 
 function setup({ orderTest = "0", lookupError = false, writeError = false } = {}) {
-  const order = { id: "order-1", amount_cents: 1500, currency: "EUR", status: "pending", provider_payload: { test: orderTest } };
+  const order = { id: "order-1", amount_cents: 1500, currency: "EUR", status: "pending", is_test: orderTest === "1", provider_payload: { test: orderTest } };
   let writes = 0;
   const db = { from() {
     let patch;
@@ -94,6 +94,13 @@ test("test callbacks must match the test order", async () => {
   assert.equal((await s.send({ test: "1" })).status, 200);
 });
 
+test("callback payload cannot override the immutable order test/live mode", async () => {
+  const s = setup();
+  s.order.provider_payload.test = "1";
+  assert.equal((await s.send({test:"1"})).status,400);
+  assert.equal(s.writes(),0);
+});
+
 test("duplicate and delayed callbacks preserve paid timestamps and terminal states", async () => {
   const s = setup();
   await s.send();
@@ -147,6 +154,7 @@ test("checkout signs the server total, payer email and test flag and stores the 
   assert.equal(response.status, 200);
   assert.equal(inserted.amount_cents, 1500);
   assert.equal(inserted.provider_payload.test, "1");
+  assert.equal(inserted.is_test, true);
   const url = new URL((await response.json()).paymentUrl);
   const params = new URLSearchParams(Buffer.from(url.searchParams.get("data"), "base64url").toString());
   assert.equal(params.get("amount"), "1500");

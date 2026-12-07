@@ -6,6 +6,9 @@ import { getCurrentAdmin } from "@/lib/admin/auth";
 import { logoutAction } from "./actions";
 import { ResourceIcon } from "./resource-icon";
 import "./admin.css";
+import { CmsNavigation } from "./cms-navigation";
+
+export const metadata = { robots: { index: false, follow: false } };
 
 export default async function AdminLayout({ children }: { children: ReactNode }) {
   const admin = await getCurrentAdmin();
@@ -22,7 +25,8 @@ export default async function AdminLayout({ children }: { children: ReactNode })
               </span>
               <span className="admin-brand-email">{admin.email}</span>
             </Link>
-            <nav className="admin-nav" aria-label="CMS sadaļas">
+            <CmsNavigation>
+              <Link href="/admin/pasutijumi/"><ResourceIcon icon="store" /><span>Pasūtījumi</span></Link>
               {/* Load the CMS shell and category together so both use the current session. */}
               {adminResources.map((resource) => (
                 <a href={`/admin/${resource.section}/`} key={resource.section}>
@@ -30,7 +34,7 @@ export default async function AdminLayout({ children }: { children: ReactNode })
                   <span>{resource.label}</span>
                 </a>
               ))}
-            </nav>
+            </CmsNavigation>
             <form action={logoutAction}>
               <button className="admin-logout-button" type="submit">
                 <svg viewBox="0 0 20 20" aria-hidden="true">
