@@ -7,6 +7,9 @@ const nextConfig: NextConfig = {
     },
   },
   images: {
+    // Serve the bundled originals directly: uncached Vercel image transforms
+    // return 402 when the project's optimization allowance is exhausted.
+    unoptimized: true,
     qualities: [75, 95],
     remotePatterns: [
       {
